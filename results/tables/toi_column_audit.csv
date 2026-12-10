@@ -1,0 +1,92 @@
+column,datatype,unit,description,rows,present,missing,missing_percent,unique_present,numeric_parsed,min,max
+tid,int,,TESS Input Catalog Identifier (TIC ID),8175,8175,0,0.0,7835,8175,2876.0,2041563029.0
+toi,char,,TESS Object of Interest Identifier (TOI nnn.xx),8175,8175,0,0.0,8175,8175,101.01,7936.01
+toidisplay,,,,8175,8175,0,0.0,8175,0,,
+toipfx,char,,TESS Object of Interest Prefix (Stellar Portion of TOI Name),8175,8175,0,0.0,7835,8175,101.0,7936.0
+ctoi_alias,char,,Community TESS Object of Interest Alias,8175,8175,0,0.0,8175,8175,2876.01,2041563029.01
+pl_pnum,int,,Number of Planets,8175,8175,0,0.0,5,8175,1.0,5.0
+tfopwg_disp,char,,TFOPWG Disposition,8175,8173,2,0.0245,6,0,,
+st_tmag,double,,Stellar TESS Magnitude Value,8175,8175,0,0.0,7261,8175,4.6278,18.8086
+st_tmagerr1,double,,Stellar TESS Magnitude Upper Uncertainty,8175,8175,0,0.0,91,8175,0.0,1.0
+st_tmagerr2,double,,Stellar TESS Magnitude Lower Uncertainty,8175,8175,0,0.0,91,8175,-1.0,0.0
+st_tmagsymerr,int,,Stellar TESS Magnitude Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+st_tmaglim,int,,Stellar TESS Magnitude Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+rastr,char,,Right Ascension (J2000) String for Display,8175,8175,0,0.0,7817,0,,
+ra,double,deg,Right Ascension (J2000) Value,8175,8175,0,0.0,7829,8175,0.08468,359.941195
+raerr1,double,deg,Right Ascension (J2000) Upper Uncertainty,8175,0,8175,100.0,0,0,,
+raerr2,double,deg,Right Ascension (J2000) Lower Undertainty,8175,0,8175,100.0,0,0,,
+rasymerr,int,,Right Ascension (J2000) Symmetric Error Flag,8175,0,8175,100.0,0,0,,
+decstr,char,,Declination (J2000) String for Display,8175,8175,0,0.0,7827,0,,
+dec,double,deg,Declination (J2000) Value,8175,8175,0,0.0,7830,8175,-89.471513,89.086923
+decerr1,double,deg,Declination (J2000) Upper Uncertainty,8175,0,8175,100.0,0,0,,
+decerr2,double,deg,Declination (J2000) Lower Uncertainty,8175,0,8175,100.0,0,0,,
+decsymerr,int,,Declination (J2000) Symmetric Error Flag,8175,0,8175,100.0,0,0,,
+st_pmra,double,mas/yr,Stellar Proper Motion in Right Ascension Value,8175,8040,135,1.6514,7171,8040,-1624.05,2074.52
+st_pmraerr1,double,mas/yr,Stellar Proper Motion in Right Ascension Upper Uncertainty,8175,8040,135,1.6514,624,8040,0.015,8.0
+st_pmraerr2,double,mas/yr,Stellar Proper Motion in Right Ascension Lower Uncertainty,8175,8040,135,1.6514,624,8040,-8.0,-0.015
+st_pmrasymerr,int,,Stellar Proper Motion in Right Ascension Symmetric Error Flag,8175,8040,135,1.6514,1,8040,1.0,1.0
+st_pmralim,int,,stellar proper motion in right ascension limit flag,8175,8040,135,1.6514,1,8040,0.0,0.0
+st_pmdec,double,mas/yr,Stellar Proper Motion in Declination Value,8175,8040,135,1.6514,7180,8040,-1230.62,1048.84
+st_pmdecerr1,double,mas/yr,Stellar Proper Motion in Declination Upper Uncertainty,8175,8040,135,1.6514,619,8040,0.016,8.0
+st_pmdecerr2,double,mas/yr,Stellar Proper Motion in Declination Lower Uncertainty,8175,8040,135,1.6514,619,8040,-8.0,-0.016
+st_pmdecsymerr,int,,Stellar Proper Motion in Declination Symmetric Error Flag,8175,8040,135,1.6514,1,8040,1.0,1.0
+st_pmdeclim,int,,Stellar Proper Motion in Declination Limit Flag,8175,8040,135,1.6514,1,8040,0.0,0.0
+pl_tranmid,double,BJD,Planet Transit Midpoint Value,8175,8175,0,0.0,8174,8175,2457925.865418,2461155.798189
+pl_tranmiderr1,double,BJD,Planet Transit Midpoint Upper Uncertainty,8175,8162,13,0.159,4473,8162,8e-06,1.6154
+pl_tranmiderr2,double,BJD,Planit Transit Midpoint Lower Uncertainty,8175,8162,13,0.159,4473,8162,-1.6154,-8e-06
+pl_tranmidsymerr,int,,Planet Transit Midpoint Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+pl_tranmidlim,int,,Planet Transit Midpoint Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+pl_orbper,double,days,Planet Orbital Period Value,8175,8066,109,1.3333,8066,8066,0.152076,1837.8897313
+pl_orbpererr1,double,days,Planet Orbital Period Upper Uncertainty,8175,8038,137,1.6758,2698,8038,1e-07,0.0215233
+pl_orbpererr2,double,days,Planet Orbital Period Lower Uncertainty,8175,8038,137,1.6758,2698,8038,-0.0215233,-1e-07
+pl_orbpersymerr,int,,Planet Orbital Period Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+pl_orbperlim,int,,Planet Orbital Period Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+pl_trandurh,double,hours,Planet Transit Duration Value,8175,8171,4,0.0489,6262,8171,0.101,30.0156194
+pl_trandurherr1,double,hours,Planet Transit Duration Upper Uncertainty,8175,8150,25,0.3058,4163,8150,0.001,167.6151521
+pl_trandurherr2,double,hours,Planet Transit Duration Lower Uncertainty,8175,8150,25,0.3058,4163,8150,-167.6151521,-0.001
+pl_trandurhsymerr,int,,Planet Transit Duration Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+pl_trandurhlim,int,,Planet Transit Duration Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+pl_trandep,double,ppm,Planet Transit Depth Value,8175,8175,0,0.0,6387,8175,24.5834929,767910.313098
+pl_trandeperr1,double,ppm,Planet Transit Depth Upper Uncertainty,8175,8166,9,0.1101,8161,8166,0.0125358,1248069.7185699
+pl_trandeperr2,double,ppm,Planet Transit Depth Lower Uncertainty,8175,8166,9,0.1101,8161,8166,-1248069.7185699,-0.0125358
+pl_trandepsymerr,int,,Planet Transit Depth Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+pl_trandeplim,int,,Planet Transit Depth Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+pl_rade,double,R_Earth,Planet Radius Value,8175,7656,519,6.3486,7624,7656,0.5525072,297.1117262
+pl_radeerr1,double,R_Earth,Planet Radius Upper Uncertainty,8175,6563,1612,19.7187,6553,6563,0.002145,317.40366
+pl_radeerr2,double,R_Earth,Planet Radius Lower Uncertainty,8175,6563,1612,19.7187,6553,6563,-317.40366,-0.002145
+pl_radesymerr,int,,Planet Radius Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+pl_radelim,int,,Planet Radius Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+pl_insol,double,Earth flux,Planet Insolation Value,8175,7990,185,2.263,7980,7990,0.0003419,280833.0
+pl_insolerr1,double,Earth flux,Planet Insolation Upper Uncertainty,8175,0,8175,100.0,0,0,,
+pl_insolerr2,double,Earth flux,Planet Insolation Lower Uncertainty,8175,0,8175,100.0,0,0,,
+pl_insolsymerr,int,,Planet Insolation Symmetric Error Flag,8175,0,8175,100.0,0,0,,
+pl_insollim,int,,Planet Insolation Limit Flag,8175,0,8175,100.0,0,0,,
+pl_eqt,double,K,Planet Equilibrium Temperature Value,8175,7863,312,3.8165,5060,7863,37.0,6413.0
+pl_eqterr1,double,K,Planet Equilibrium Temperature Upper Uncertainty,8175,0,8175,100.0,0,0,,
+pl_eqterr2,double,K,Planet Equilibrium Temperature Lower Uncertainty,8175,0,8175,100.0,0,0,,
+pl_eqtsymerr,int,,Planet Equilibrium Temperature Symmetric Error Flag,8175,0,8175,100.0,0,0,,
+pl_eqtlim,int,,Planet Equilibrium Temperature Limit Flag,8175,0,8175,100.0,0,0,,
+st_dist,double,pc,Stellar Distance Value,8175,7952,223,2.7278,7593,7952,6.53127,14728.3
+st_disterr1,double,pc,Stellar Distance Upper Uncertainty,8175,7423,752,9.1988,6500,7423,0.002835,4020.6
+st_disterr2,double,pc,Stellar Distance Lower Uncertainty,8175,7423,752,9.1988,6500,7423,-4020.6,-0.002835
+st_distsymerr,int,,Stellar Distance Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+st_distlim,int,,Stellar Distance Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+st_teff,double,K,Stellar Effective Temperature Value,8175,8000,175,2.1407,4679,8000,2808.0,50000.0
+st_tefferr1,double,K,Stellar Effective Termperature Upper Uncertainty,8175,7671,504,6.1651,2792,7671,4.4,7000.0
+st_tefferr2,double,K,Stellar Effecitve Temperature Lower Uncertainty,8175,7671,504,6.1651,2792,7671,-7000.0,-4.4
+st_teffsymerr,int,,Stellar Effective Temperature Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+st_tefflim,int,,Stellar Effective Temperature Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+st_logg,double,cm/s**2,Stellar log(g) Value,8175,7273,902,11.0336,2123,7273,0.1,5.96065
+st_loggerr1,double,cm/s**2,Stellar log(g) Upper Uncertanty,8175,5776,2399,29.3456,1729,5776,0.0003912,2.01084
+st_loggerr2,double,cm/s**2,Stellar log(g) Lower Uncertainty,8175,5776,2399,29.3456,1729,5776,-2.01084,-0.0003912
+st_loggsymerr,int,,Stellar log(g) Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+st_logglim,int,,Stellar log(g) Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+st_rad,double,R_Sun,Stellar Radius Value,8175,7544,631,7.7187,2790,7544,0.114827,102.03
+st_raderr1,double,R_Sun,Stellar Radius Upper Uncertainty,8175,6007,2168,26.5199,1869,6007,0.0033573,1.72302
+st_raderr2,double,R_Sun,Stellar Radius Lower Uncertainty,8175,6007,2168,26.5199,1869,6007,-1.72302,-0.0033573
+st_radsymerr,int,,Stellar Radius Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+st_radlim,int,,Stellar Radius Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+sectors,char,,Sectors (TBD),8175,0,8175,100.0,0,0,,
+toi_created,char,,TOI Created Date,8175,8175,0,0.0,2016,0,,
+rowupdate,char,,Last Update Date,8175,8175,0,0.0,1139,0,,
+release_date,char,,Release Date,8175,8175,0,0.0,1,0,,

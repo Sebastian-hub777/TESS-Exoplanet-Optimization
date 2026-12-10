@@ -1,0 +1,21 @@
+column,present,missing_percent,unit,description
+toi,8175,0.0,,TESS Object of Interest Identifier (TOI nnn.xx)
+tid,8175,0.0,,TESS Input Catalog Identifier (TIC ID)
+tfopwg_disp,8173,0.0245,,TFOPWG Disposition
+pl_orbper,8066,1.3333,days,Planet Orbital Period Value
+pl_orbpererr1,8038,1.6758,days,Planet Orbital Period Upper Uncertainty
+pl_orbpererr2,8038,1.6758,days,Planet Orbital Period Lower Uncertainty
+pl_tranmid,8175,0.0,BJD,Planet Transit Midpoint Value
+pl_tranmiderr1,8162,0.159,BJD,Planet Transit Midpoint Upper Uncertainty
+pl_tranmiderr2,8162,0.159,BJD,Planit Transit Midpoint Lower Uncertainty
+pl_trandurh,8171,0.0489,hours,Planet Transit Duration Value
+pl_trandurherr1,8150,0.3058,hours,Planet Transit Duration Upper Uncertainty
+pl_trandurherr2,8150,0.3058,hours,Planet Transit Duration Lower Uncertainty
+pl_trandep,8175,0.0,ppm,Planet Transit Depth Value
+pl_rade,7656,6.3486,R_Earth,Planet Radius Value
+pl_radeerr1,6563,19.7187,R_Earth,Planet Radius Upper Uncertainty
+pl_radeerr2,6563,19.7187,R_Earth,Planet Radius Lower Uncertainty
+st_rad,7544,7.7187,R_Sun,Stellar Radius Value
+st_raderr1,6007,26.5199,R_Sun,Stellar Radius Upper Uncertainty
+st_raderr2,6007,26.5199,R_Sun,Stellar Radius Lower Uncertainty
+st_tmag,8175,0.0,,Stellar TESS Magnitude Value

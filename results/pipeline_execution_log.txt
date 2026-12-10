@@ -1,0 +1,131 @@
+Created: data\processed\toi_photometric_scored.csv
+Rows: 8175
+ photometric_utility_rank     toi  st_tmag  transit_depth_ppm  depth_extreme_flag  photometric_utility_score
+                        1 1978.01  5.66600       15384.171712               False                   1.570105
+                        2 1141.01  8.85230      156467.547964               False                   1.511612
+                        3 4470.01  6.84810       25854.214456               False                   1.461261
+                        4 2666.01  6.98870       22040.000000               False                   1.391814
+                        5 1830.01  7.01660       20040.000000               False                   1.361837
+                        6 5972.01  7.12740       17803.000000               False                   1.309004
+                        7 1025.01  5.53240        4965.249652               False                   1.308755
+                        8 1151.01  7.55216       15748.000000               False                   1.190975
+                        9 1013.01  7.60950       14939.634222               False                   1.165818
+                       10 1029.01  6.84100        7170.000000               False                   1.135355
+Created: data\processed\photometric_weight_sensitivity.csv
+Rows: 8175
+
+Rank correlations:
+                             rank_brightness_75_depth_25  rank_balanced_50_50  rank_depth_75_brightness_25
+rank_brightness_75_depth_25                       1.0000               0.5735                      -0.1532
+rank_balanced_50_50                               0.5735               1.0000                       0.6710
+rank_depth_75_brightness_25                      -0.1532               0.6710                       1.0000
+
+Largest rank changes:
+    toi  st_tmag  transit_depth_ppm  rank_brightness_75_depth_25  rank_balanced_50_50  rank_depth_75_brightness_25  rank_range
+7388.01  17.0070      767910.313098                         8165                 1322                            3        8162
+1690.01  16.3380      484643.744139                         8145                 1226                            6        8139
+2438.01  16.2463      504062.379922                         8141                 1070                            4        8137
+7852.01  18.8086      284760.968401                         8175                 7767                           57        8118
+7920.01  16.4487      167613.557539                         8167                 3984                           50        8117
+5090.01  16.0573      132105.043517                         8159                 3713                           64        8095
+1729.01  18.3324      192007.959800                         8174                 7782                          115        8059
+2637.01  15.8445      105147.465567                         8150                 3916                           93        8057
+2208.01  15.7438       95188.551190                         8146                 3992                          119        8027
+2610.01  15.8953       96363.092660                         8156                 4379                          130        8026
+Created: data\processed\integrated_candidates.csv
+Rows: 8175
+Matched TOI: 8175
+Unmatched TOI: 0
+Eligible coverage/cost: 8034
+Valid H1 resource costs: 8034
+
+H1 resource cost summary:
+count    8034.0000
+mean       39.8244
+std        80.9963
+min         5.2990
+25%        10.7557
+50%        14.0142
+75%        23.6139
+95%       178.9734
+max      2015.8550
+Created: results\prioritized_candidates.csv
+Created: results\budget_summary.csv
+Eligible candidates: 8034
+
+Budget summary:
+ budget_hours  selected_candidates  used_hours  unused_hours  total_normalized_utility  mean_normalized_utility  maximum_selected_cost
+        500.0                   65    499.7290        0.2710                   41.3980                   0.6369                11.1618
+       1000.0                  127    999.8167        0.1833                   77.0493                   0.6067                13.2350
+       2000.0                  244   1999.4857        0.5143                  141.6620                   0.5806                13.2350
+Created: results\figures\01_depth_vs_tmag.png
+Created: results\figures\02_weight_rank_comparison.png
+Created: results\figures\03_cumulative_utility.png
+Created: results\top_candidates_1000h.csv
+Rows in presentation table: 25
+
+Presentation outputs completed successfully.
+...............................................................          [100%]
+63 passed in 2.96s
+TESS candidate-prioritization pipeline
+Project root: D:\Downloads\TESS_Prioritization_Q1
+Python executable: D:\Anaconda\envs\tess-prioritization\python.exe
+
+========================================================================
+STEP: Photometric utility
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe D:\Downloads\TESS_Prioritization_Q1\src\photometric_utility.py
+Completed in 1.00 seconds.
+
+========================================================================
+STEP: Photometric weight sensitivity
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe D:\Downloads\TESS_Prioritization_Q1\src\sensitivity_photometric.py
+Completed in 1.00 seconds.
+
+========================================================================
+STEP: Photometric and cost integration
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe D:\Downloads\TESS_Prioritization_Q1\src\integrate_candidates.py
+Completed in 1.23 seconds.
+
+========================================================================
+STEP: Budget optimization
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe D:\Downloads\TESS_Prioritization_Q1\src\optimize_budget.py
+Completed in 2.17 seconds.
+
+========================================================================
+STEP: Figures and presentation table
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe D:\Downloads\TESS_Prioritization_Q1\src\generate_figures.py
+Completed in 4.82 seconds.
+
+Validated final output files:
+- data\processed\toi_photometric_scored.csv
+- data\processed\photometric_weight_sensitivity.csv
+- data\processed\integrated_candidates.csv
+- results\prioritized_candidates.csv
+- results\budget_summary.csv
+- results\top_candidates_1000h.csv
+- results\figures\01_depth_vs_tmag.png
+- results\figures\02_weight_rank_comparison.png
+- results\figures\03_cumulative_utility.png
+
+========================================================================
+STEP: Automated test suite
+========================================================================
+Command: D:\Anaconda\envs\tess-prioritization\python.exe -m pytest -q
+Completed in 3.59 seconds.
+
+========================================================================
+PIPELINE COMPLETED SUCCESSFULLY
+========================================================================
+Photometric utility: 1.00 s
+Photometric weight sensitivity: 1.00 s
+Photometric and cost integration: 1.23 s
+Budget optimization: 2.17 s
+Figures and presentation table: 4.82 s
+Automated test suite: 3.59 s
+Total elapsed time: 13.81 s
+All expected outputs exist and all tests passed.

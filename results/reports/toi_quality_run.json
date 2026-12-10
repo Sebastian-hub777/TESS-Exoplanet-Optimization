@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-11-16T04:57:18.934923+00:00",
+  "raw_file": "data\\raw\\nasa_exoplanet_archive\\toi_20261116T041825Z.csv",
+  "raw_sha256": "40c823cc4a4fc9ac65fa4046b29f97528c97f9ce350d2aa9491a9e282e665b78",
+  "rows": 8175,
+  "columns": 91,
+  "outputs": [
+    "results/tables/toi_column_audit.csv",
+    "results/tables/toi_missingness.csv",
+    "results/tables/toi_disposition_counts.csv",
+    "results/tables/toi_duplicate_audit.csv",
+    "results/tables/toi_physical_range_flags.csv",
+    "results/tables/toi_key_parameter_coverage.csv",
+    "results/reports/toi_quality_report.md"
+  ]
+}

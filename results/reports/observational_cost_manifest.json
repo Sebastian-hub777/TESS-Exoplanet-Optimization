@@ -1,0 +1,39 @@
+{
+  "generated_at_utc": "2026-11-23T19:29:10.837831+00:00",
+  "scenario_id": "LCO_1M_SINISTRO_REFERENCE_V1",
+  "cohort_file": "data/processed/toi_ephemeris_cohort.csv",
+  "cohort_sha256": "0dc72b1eb2356f12cf810af3060a9fe73a111453b79dbf901c14167f2dbc17e8",
+  "config_file": "config/instrument_lco_1m_sinistro_reference.json",
+  "config_sha256": "9006332639759499f5790c6a72991834e5ca27cb01bc1a5929ea18cb7663b665",
+  "source_rows": 8175,
+  "eligible_rows": 8034,
+  "excluded_rows": 141,
+  "horizons_years": [
+    1,
+    3,
+    5
+  ],
+  "rho_reference": 0.0,
+  "sigma_multipliers": [
+    1.0,
+    2.0,
+    3.0
+  ],
+  "baseline_each_side_hours": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "setup_hours": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "weather_efficiencies": [
+    0.5,
+    0.7,
+    0.9
+  ],
+  "python": "3.11.18",
+  "interpretation": "coverage_time_only_not_detectability_or_priority"
+}

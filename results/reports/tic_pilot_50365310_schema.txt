@@ -1,0 +1,169 @@
+MAST TIC HTTP pilot query
+retrieved_at_utc: 2026-12-02T16:15:36.377089+00:00
+toi: 1000.01
+tic_id: 50365310
+returned_rows: 1
+returned_columns: 125
+
+candidate_photometry_and_stellar_columns:
+ID: 50365310
+version: 20190415
+ra: 112.35773412505
+dec: -12.6959595449479
+Bmag: 9.639
+e_Bmag: 0.045
+Vmag: 9.602
+e_Vmag: 0.004
+umag: None
+e_umag: None
+gmag: None
+e_gmag: None
+rmag: None
+e_rmag: None
+imag: None
+e_imag: None
+zmag: None
+e_zmag: None
+Jmag: 9.443
+e_Jmag: 0.021
+Hmag: 9.503
+e_Hmag: 0.024
+Kmag: 9.441
+e_Kmag: 0.021
+GAIAmag: 9.61202
+e_GAIAmag: 0.000444
+Tmag: 9.604
+e_Tmag: 0.0133
+Teff: 10249
+e_Teff: 264.712
+ebv: 0.100639
+e_ebv: 0.01352145
+numcont: 632
+contratio: 0.0489296466
+
+all_columns:
+ID
+version
+HIP
+TYC
+UCAC
+TWOMASS
+SDSS
+ALLWISE
+GAIA
+APASS
+KIC
+objType
+typeSrc
+ra
+dec
+POSflag
+pmRA
+e_pmRA
+pmDEC
+e_pmDEC
+PMflag
+plx
+e_plx
+PARflag
+gallong
+gallat
+eclong
+eclat
+Bmag
+e_Bmag
+Vmag
+e_Vmag
+umag
+e_umag
+gmag
+e_gmag
+rmag
+e_rmag
+imag
+e_imag
+zmag
+e_zmag
+Jmag
+e_Jmag
+Hmag
+e_Hmag
+Kmag
+e_Kmag
+TWOMflag
+prox
+w1mag
+e_w1mag
+w2mag
+e_w2mag
+w3mag
+e_w3mag
+w4mag
+e_w4mag
+GAIAmag
+e_GAIAmag
+Tmag
+e_Tmag
+TESSflag
+SPFlag
+Teff
+e_Teff
+logg
+e_logg
+MH
+e_MH
+rad
+e_rad
+mass
+e_mass
+rho
+e_rho
+lumclass
+lum
+e_lum
+d
+e_d
+ebv
+e_ebv
+numcont
+contratio
+disposition
+duplicate_id
+priority
+eneg_EBV
+epos_EBV
+EBVflag
+eneg_Mass
+epos_Mass
+eneg_Rad
+epos_Rad
+eneg_rho
+epos_rho
+eneg_logg
+epos_logg
+eneg_lum
+epos_lum
+eneg_dist
+epos_dist
+distflag
+eneg_Teff
+epos_Teff
+TeffFlag
+gaiabp
+e_gaiabp
+gaiarp
+e_gaiarp
+gaiaqflag
+starchareFlag
+VmagFlag
+BmagFlag
+splists
+e_RA
+e_Dec
+RA_orig
+Dec_orig
+e_RA_orig
+e_Dec_orig
+raddflag
+wdflag
+objID

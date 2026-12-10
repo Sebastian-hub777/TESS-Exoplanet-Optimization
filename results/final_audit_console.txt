@@ -1,0 +1,36 @@
+TESS PRIORITIZATION FINAL TECHNICAL AUDIT
+================================================
+PASS | File exists and is non-empty: data\processed\integrated_candidates.csv
+PASS | File exists and is non-empty: results\prioritized_candidates.csv
+PASS | File exists and is non-empty: results\budget_summary.csv
+PASS | File exists and is non-empty: results\top_candidates_1000h.csv
+PASS | File exists and is non-empty: results\pipeline_execution_log.txt
+PASS | File exists and is non-empty: results\figures\01_depth_vs_tmag.png
+PASS | File exists and is non-empty: results\figures\02_weight_rank_comparison.png
+PASS | File exists and is non-empty: results\figures\03_cumulative_utility.png
+PASS | Integrated dataset contains 8,175 candidates
+PASS | Integrated TOI identifiers are unique
+PASS | All 8,175 TOI identifiers matched the cost table
+PASS | Exactly 8,034 candidates have valid H1 costs
+PASS | Budget summary contains 500, 1,000, and 2,000 hours
+PASS | Budget 500: costs are positive and finite
+PASS | Budget 500: used 499.7290 hours without exceeding the limit
+PASS | Budget 500: selected TOI are unique
+PASS | Budget 1000: costs are positive and finite
+PASS | Budget 1000: used 999.8167 hours without exceeding the limit
+PASS | Budget 1000: selected TOI are unique
+PASS | Budget 2000: costs are positive and finite
+PASS | Budget 2000: used 1999.4857 hours without exceeding the limit
+PASS | Budget 2000: selected TOI are unique
+PASS | Presentation table contains 25 candidates
+PASS | Presentation-table TOI identifiers are unique
+PASS | Pipeline execution log records successful completion
+PASS | Pipeline log confirms outputs and tests
+
+FINAL STATUS: ALL TECHNICAL AUDIT CHECKS PASSED
+Integrated candidates: 8175
+Valid H1-cost candidates: 8034
+Budget scenarios: 3
+Presentation candidates: 25
+
+Created: results\final_audit.txt
