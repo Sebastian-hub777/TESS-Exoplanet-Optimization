@@ -1,0 +1,16 @@
+{
+  "generated_at_utc": "2026-12-04T22:24:05.254404+00:00",
+  "source_file": "data/raw/nasa_exoplanet_archive/toi_20261116T041825Z.csv",
+  "source_sha256": "40c823cc4a4fc9ac65fa4046b29f97528c97f9ce350d2aa9491a9e282e665b78",
+  "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+  "requested": 45,
+  "successful": 45,
+  "failed": 0,
+  "mast_endpoint": "https://mast.stsci.edu/api/v0/invoke",
+  "service": "Mast.Catalogs.Filtered.Tic.Rows",
+  "sample_file": "data/metadata/tic_stratified_pilot_20261204T222405Z.csv",
+  "sample_sha256": "547fc8260aeb5723f5cce4ee7cefec2130e379e5b7309574c497ebaf52215b57",
+  "coverage_file": "results/tables/tic_photometry_coverage.csv",
+  "report": "results/reports/tic_stratified_pilot_report.md",
+  "purpose": "photometric-coverage pilot; no light curves downloaded"
+}

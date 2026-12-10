@@ -1,0 +1,69 @@
+{
+  "retrieved_at_utc": "2026-12-02T16:15:36.377089+00:00",
+  "catalog": "MAST TESS Input Catalog",
+  "endpoint": "https://mast.stsci.edu/api/v0/invoke",
+  "request": {
+    "service": "Mast.Catalogs.Filtered.Tic.Rows",
+    "params": {
+      "columns": "*",
+      "filters": [
+        {
+          "paramName": "ID",
+          "values": [
+            "50365310"
+          ]
+        }
+      ]
+    },
+    "format": "json",
+    "pagesize": 10,
+    "page": 1,
+    "removenullcolumns": false,
+    "timeout": 60
+  },
+  "toi": "1000.01",
+  "tic_id": 50365310,
+  "returned_rows": 1,
+  "returned_columns": 125,
+  "candidate_columns": [
+    "ID",
+    "version",
+    "ra",
+    "dec",
+    "Bmag",
+    "e_Bmag",
+    "Vmag",
+    "e_Vmag",
+    "umag",
+    "e_umag",
+    "gmag",
+    "e_gmag",
+    "rmag",
+    "e_rmag",
+    "imag",
+    "e_imag",
+    "zmag",
+    "e_zmag",
+    "Jmag",
+    "e_Jmag",
+    "Hmag",
+    "e_Hmag",
+    "Kmag",
+    "e_Kmag",
+    "GAIAmag",
+    "e_GAIAmag",
+    "Tmag",
+    "e_Tmag",
+    "Teff",
+    "e_Teff",
+    "ebv",
+    "e_ebv",
+    "numcont",
+    "contratio"
+  ],
+  "pilot_csv": "data/metadata/tic_pilot_50365310.csv",
+  "pilot_csv_sha256": "ef795514b4732702c3dbbbbe167a1e2e591c42988f79b477594ac5c31ce4193d",
+  "schema_report": "results/reports/tic_pilot_50365310_schema.txt",
+  "purpose": "low-volume calibration-input audit; not light-curve acquisition",
+  "implementation_note": "Direct official MAST HTTP API; astroquery bypassed because Windows App Control blocked an Astropy DLL."
+}

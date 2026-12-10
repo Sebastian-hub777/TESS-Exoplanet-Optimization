@@ -1,0 +1,16 @@
+{
+  "dataset": "NASA Exoplanet Archive TOI",
+  "retrieved_at_utc": "2026-11-16T04:18:25.931332+00:00",
+  "warning": "Current mutable snapshot; not valid alone for historical validation.",
+  "query": "select * from toi order by toi",
+  "schema_query": "select column_name,datatype,description,unit,ucd from TAP_SCHEMA.columns where table_name='toi'",
+  "request_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+%2A+from+toi+order+by+toi&format=csv",
+  "schema_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+column_name%2Cdatatype%2Cdescription%2Cunit%2Cucd+from+TAP_SCHEMA.columns+where+table_name%3D%27toi%27&format=csv",
+  "raw_file": "data/raw/nasa_exoplanet_archive/toi_20261116T041825Z.csv",
+  "schema_file": "data/metadata/toi_schema_20261116T041825Z.csv",
+  "rows": 8175,
+  "columns": 91,
+  "sha256": "40c823cc4a4fc9ac65fa4046b29f97528c97f9ce350d2aa9491a9e282e665b78",
+  "schema_sha256": "c57ae643f1af604bc9b50199c4d10a432fe4e8b33b1e88c8a5e82d6ba4987875",
+  "python": "3.11.18 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 18:13:29) [MSC v.1942 64 bit (AMD64)]"
+}
