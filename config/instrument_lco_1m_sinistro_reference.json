@@ -1,0 +1,39 @@
+{
+  "scenario_id": "LCO_1M_SINISTRO_REFERENCE_V1",
+  "status": "reference_scenario_not_allocated_observing_time",
+  "scientific_mode": "seeing_limited_time_series_photometry_for_transit_recovery_and_ephemeris_refinement",
+  "facility": "Las Cumbres Observatory",
+  "telescope_class_m": 1.0,
+  "instrument": "Sinistro",
+  "readout_mode": "central_2k_2x2",
+  "official_specifications": {
+    "field_of_view_arcmin": [13.0, 13.0],
+    "pixel_scale_arcsec_per_binned_pixel": 0.778,
+    "readout_overhead_seconds_upper_bound": 9.0,
+    "read_noise_electrons_typical": 8.0,
+    "effective_full_well_electrons_per_binned_pixel": 340000,
+    "supported_flat_field_filters": ["up", "gp", "rp", "ip", "zp", "w"],
+    "recommended_exposure_time_range_seconds_for_fast_mode": [1, 120]
+  },
+  "analysis_assumptions_not_official_specs": {
+    "baseline_before_transit_hours": 1.0,
+    "baseline_after_transit_hours": 1.0,
+    "acquisition_and_setup_hours": 0.25,
+    "weather_efficiency_scenarios": [0.5, 0.7, 0.9],
+    "timing_window_sigma_multiplier": 3.0,
+    "default_filter": "ip",
+    "exposure_time_seconds_grid": [30, 60, 90, 120]
+  },
+  "cost_model_v1": "duration_hours + 2 * timing_window_sigma_multiplier * sigma_midtime_hours + baseline_before_hours + baseline_after_hours + acquisition_and_setup_hours",
+  "limitations": [
+    "No observing time, telescope access, or achieved precision is assumed.",
+    "Sinistro cameras are scheduled for replacement in 2026/2027; the scenario is retained only as a documented reference benchmark.",
+    "Photometric precision, sky background, seeing, airmass, lunar conditions, scintillation, saturation, and comparison-star availability are not yet modeled.",
+    "The scenario does not yet establish that a transit is detectable or observable from a specific site and date."
+  ],
+  "sources": [
+    "https://lco.global/observatory/instruments/sinistro/",
+    "https://lco.global/observatory/telescopes/1m0/1m-spec/",
+    "https://tess.mit.edu/followup/"
+  ]
+}

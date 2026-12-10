@@ -1,0 +1,19 @@
+PHOTOMETRIC QUALITY AUDIT
+Rows: 8175
+Duplicate TOI: 0
+Invalid photometry: 0
+Extreme depth > 500000 ppm: 2
+
+DEPTH QUANTILES (ppm):
+0.01      176.245610
+0.05      380.000000
+0.25     1450.912515
+0.50     4735.000000
+0.75    10294.500000
+0.95    24453.850764
+0.99    50475.078000
+
+EXTREME RECORDS:
+    toi  toidisplay  st_tmag  transit_depth_ppm  transit_depth_percent  pl_trandeplim
+7388.01 TOI-7388.01  17.0070      767910.313098              76.791031              0
+2438.01 TOI-2438.01  16.2463      504062.379922              50.406238              0

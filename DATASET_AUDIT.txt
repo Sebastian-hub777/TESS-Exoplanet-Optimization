@@ -1,0 +1,393 @@
+FILE: data\metadata\tic_pilot_50365310.csv
+ROWS: 1
+MATCHING COLUMNS:
+  Tmag
+  e_Tmag
+
+FILE: data\metadata\tic_stratified_pilot_20261202T162820Z.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+  toi_tmag
+  toi_teff
+  toi_depth_ppm
+  toi_ra_deg
+  toi_dec_deg
+  stratum_tmag
+  stratum_depth
+  shared_tic
+  tic_multiplicity_records
+  tic_ID
+  tic_Tmag
+  tic_e_Tmag
+  tic_GAIAmag
+  tic_e_GAIAmag
+  tic_Bmag
+  tic_e_Bmag
+  tic_Vmag
+  tic_e_Vmag
+  tic_umag
+  tic_e_umag
+  tic_gmag
+  tic_e_gmag
+  tic_rmag
+  tic_e_rmag
+  tic_imag
+  tic_e_imag
+  tic_zmag
+  tic_e_zmag
+  tic_Jmag
+  tic_e_Jmag
+  tic_Hmag
+  tic_e_Hmag
+  tic_Kmag
+  tic_e_Kmag
+  tic_Teff
+  tic_e_Teff
+  tic_ebv
+  tic_e_ebv
+  tic_contratio
+  tic_numcont
+  tic_ra
+  tic_dec
+  tic_version
+
+FILE: data\metadata\tic_stratified_pilot_20261202T162846Z.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+  toi_tmag
+  toi_teff
+  toi_depth_ppm
+  toi_ra_deg
+  toi_dec_deg
+  stratum_tmag
+  stratum_depth
+  shared_tic
+  tic_multiplicity_records
+  tic_ID
+  tic_Tmag
+  tic_e_Tmag
+  tic_GAIAmag
+  tic_e_GAIAmag
+  tic_Bmag
+  tic_e_Bmag
+  tic_Vmag
+  tic_e_Vmag
+  tic_umag
+  tic_e_umag
+  tic_gmag
+  tic_e_gmag
+  tic_rmag
+  tic_e_rmag
+  tic_imag
+  tic_e_imag
+  tic_zmag
+  tic_e_zmag
+  tic_Jmag
+  tic_e_Jmag
+  tic_Hmag
+  tic_e_Hmag
+  tic_Kmag
+  tic_e_Kmag
+  tic_Teff
+  tic_e_Teff
+  tic_ebv
+  tic_e_ebv
+  tic_contratio
+  tic_numcont
+  tic_ra
+  tic_dec
+  tic_version
+
+FILE: data\metadata\tic_stratified_pilot_20261204T220740Z.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+  toi_tmag
+  toi_teff
+  toi_depth_ppm
+  toi_ra_deg
+  toi_dec_deg
+  stratum_tmag
+  stratum_depth
+  shared_tic
+  tic_multiplicity_records
+  tic_ID
+  tic_Tmag
+  tic_e_Tmag
+  tic_GAIAmag
+  tic_e_GAIAmag
+  tic_Bmag
+  tic_e_Bmag
+  tic_Vmag
+  tic_e_Vmag
+  tic_umag
+  tic_e_umag
+  tic_gmag
+  tic_e_gmag
+  tic_rmag
+  tic_e_rmag
+  tic_imag
+  tic_e_imag
+  tic_zmag
+  tic_e_zmag
+  tic_Jmag
+  tic_e_Jmag
+  tic_Hmag
+  tic_e_Hmag
+  tic_Kmag
+  tic_e_Kmag
+  tic_Teff
+  tic_e_Teff
+  tic_logg
+  tic_e_logg
+  tic_rad
+  tic_e_rad
+  tic_mass
+  tic_e_mass
+  tic_lum
+  tic_e_lum
+  tic_ebv
+  tic_e_ebv
+  tic_contratio
+  tic_numcont
+  tic_ra
+  tic_dec
+  tic_version
+
+FILE: data\metadata\tic_stratified_pilot_20261204T222405Z.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+  toi_tmag
+  toi_teff
+  toi_depth_ppm
+  toi_ra_deg
+  toi_dec_deg
+  stratum_tmag
+  stratum_depth
+  shared_tic
+  tic_multiplicity_records
+  tic_ID
+  tic_Tmag
+  tic_e_Tmag
+  tic_GAIAmag
+  tic_e_GAIAmag
+  tic_Bmag
+  tic_e_Bmag
+  tic_Vmag
+  tic_e_Vmag
+  tic_umag
+  tic_e_umag
+  tic_gmag
+  tic_e_gmag
+  tic_rmag
+  tic_e_rmag
+  tic_imag
+  tic_e_imag
+  tic_zmag
+  tic_e_zmag
+  tic_Jmag
+  tic_e_Jmag
+  tic_Hmag
+  tic_e_Hmag
+  tic_Kmag
+  tic_e_Kmag
+  tic_Teff
+  tic_e_Teff
+  tic_logg
+  tic_e_logg
+  tic_rad
+  tic_e_rad
+  tic_mass
+  tic_e_mass
+  tic_lum
+  tic_e_lum
+  tic_MH
+  tic_e_MH
+  tic_ebv
+  tic_e_ebv
+  tic_contratio
+  tic_numcont
+  tic_ra
+  tic_dec
+  tic_version
+
+FILE: data\metadata\tic_stratified_pilot_failures_20261202T162820Z.csv
+ROWS: 0
+MATCHING COLUMNS:
+  toi
+  tic_id
+
+FILE: data\metadata\tic_stratified_pilot_failures_20261202T162846Z.csv
+ROWS: 0
+MATCHING COLUMNS:
+  toi
+  tic_id
+
+FILE: data\metadata\tic_stratified_pilot_failures_20261204T220740Z.csv
+ROWS: 0
+MATCHING COLUMNS:
+  toi
+  tic_id
+
+FILE: data\metadata\tic_stratified_pilot_failures_20261204T222405Z.csv
+ROWS: 0
+MATCHING COLUMNS:
+  toi
+  tic_id
+
+FILE: data\metadata\toi_schema_20261116T041825Z.csv
+ROWS: 90
+MATCHING COLUMNS:
+
+
+FILE: data\processed\toi_ephemeris_cohort.csv
+ROWS: 8175
+MATCHING COLUMNS:
+  toi
+  toidisplay
+  toipfx
+  ctoi_alias
+  st_tmag
+  st_tmagerr1
+  st_tmagerr2
+  st_tmagsymerr
+  st_tmaglim
+  pl_trandep
+  pl_trandeperr1
+  pl_trandeperr2
+  pl_trandepsymerr
+  pl_trandeplim
+  toi_created
+  period_days
+  sigma_period_days
+
+FILE: data\processed\toi_observational_cost.csv
+ROWS: 8175
+MATCHING COLUMNS:
+  toi
+  toidisplay
+  toipfx
+  ctoi_alias
+  st_tmag
+  st_tmagerr1
+  st_tmagerr2
+  st_tmagsymerr
+  st_tmaglim
+  pl_trandep
+  pl_trandeperr1
+  pl_trandeperr2
+  pl_trandepsymerr
+  pl_trandeplim
+  toi_created
+  period_days
+  sigma_period_days
+  duration_hours_used
+
+FILE: data\raw\nasa_exoplanet_archive\toi_20261116T041825Z.csv
+ROWS: 8175
+MATCHING COLUMNS:
+  toi
+  toidisplay
+  toipfx
+  ctoi_alias
+  st_tmag
+  st_tmagerr1
+  st_tmagerr2
+  st_tmagsymerr
+  st_tmaglim
+  pl_trandep
+  pl_trandeperr1
+  pl_trandeperr2
+  pl_trandepsymerr
+  pl_trandeplim
+  toi_created
+
+FILE: results\tables\coverage_cost_summary.csv
+ROWS: 3
+MATCHING COLUMNS:
+
+
+FILE: results\tables\coverage_exclusion_reasons.csv
+ROWS: 2
+MATCHING COLUMNS:
+
+
+FILE: results\tables\coverage_feasibility_flags.csv
+ROWS: 24102
+MATCHING COLUMNS:
+  toi
+
+FILE: results\tables\coverage_sensitivity_summary.csv
+ROWS: 81
+MATCHING COLUMNS:
+
+
+FILE: results\tables\ephemeris_exclusion_reasons.csv
+ROWS: 3
+MATCHING COLUMNS:
+
+
+FILE: results\tables\ephemeris_horizon_summary.csv
+ROWS: 3
+MATCHING COLUMNS:
+
+
+FILE: results\tables\ephemeris_parameter_audit.csv
+ROWS: 4
+MATCHING COLUMNS:
+
+
+FILE: results\tables\photometric_transformation_applicability.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+
+FILE: results\tables\photometric_transformation_stellar_class.csv
+ROWS: 45
+MATCHING COLUMNS:
+  toi
+  tic_id
+  tic_logg
+
+FILE: results\tables\tic_photometry_coverage.csv
+ROWS: 43
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_column_audit.csv
+ROWS: 91
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_disposition_counts.csv
+ROWS: 7
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_duplicate_audit.csv
+ROWS: 263
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_key_parameter_coverage.csv
+ROWS: 20
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_missingness.csv
+ROWS: 91
+MATCHING COLUMNS:
+
+
+FILE: results\tables\toi_physical_range_flags.csv
+ROWS: 0
+MATCHING COLUMNS:
+  toi

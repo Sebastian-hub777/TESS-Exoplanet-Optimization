@@ -1,0 +1,399 @@
+DECISION_LOG.md: 71: - Filtering condition: Every filtering criterion must have a physical, statistical, or observational justification and must be recorded before it is applied.
+DECISION_LOG.md: 73: ## D-006 | 2026-11-16 | Preserve Multiple TOIs per TIC
+DECISION_LOG.md: 75: - Decision: Do not deduplicate the table using the TIC identifier.
+DECISION_LOG.md: 78: - Shared TICs: 263.
+DECISION_LOG.md: 79: - TOI records within shared TIC groups: 603.
+DECISION_LOG.md: 80: - Additional records after the first TOI associated with each TIC: 340.
+DECISION_LOG.md: 81: - Interpretation: A shared TIC groups multiple TOI records associated with the same star, but it does not, by itself, constitute evidence of a confirmed multi-planet system.
+DECISION_LOG.md: 83: - Retain only one row per TIC.
+DECISION_LOG.md: 84: - Select the TOI with the greatest transit depth for each star.
+DECISION_LOG.md: 86: - Scientific rationale: The TOI is the unit of signal and prioritization, whereas the TIC identifies the host star or cataloged source.
+DECISION_LOG.md: 87: - Methodological consequence: The TOI will be the primary prioritization unit, while the TIC will serve as a grouping variable.
+DECISION_LOG.md: 89: - Restriction: Shared TIC groups must not be described as “confirmed multi-planet systems” without additional evidence.
+DECISION_LOG.md: 100: - Transit depth: 8,175 of 8,175 records.
+DECISION_LOG.md: 105: - Photometry focused exclusively on transit depth.
+DECISION_LOG.md: 130: - Limitation: The horizons are analytical scenarios and do not yet constitute approved observing dates.
+DECISION_LOG.md: 204: - Evidence: A deterministic stratified pilot of 45 unique TIC hosts returned 45 successful queries and 0 failures.
+DECISION_LOG.md: 220: - Missing-data rule: no synthetic Sloan magnitude will be assigned without an explicitly documented transformation or model-based scenario.
+DECISION_LOG.md: 227: - Evidence from the 45-TIC stratified pilot:
+DECISION_LOG.md: 230: - TIC metallicity availability: 6/45, 13.33%.
+DECISION_LOG.md: 231: - Missing TIC metallicity: 39/45, 86.67%.
+DECISION_LOG.md: 238: - TESS-domain baseline: use catalog Tmag and transit depth without treating the resulting TESS count rate as a Sinistro count rate.
+PROGRESS_LOG.md: 6: - Completed: Full project structure, thematic proposal, master documents, research questions, preliminary protocol, and initial literature matrix.
+PROGRESS_LOG.md: 11: - Next step: Build a systematic literature matrix and an observational decision table before downloading data.
+PROGRESS_LOG.md: 21: - Status: The program was installed and syntactically validated; execution remained pending.
+PROGRESS_LOG.md: 73: - Provisional interpretation: Repeated identifiers must not be removed automatically. Shared TICs group multiple TOI records associated with the same star, but this grouping does not, by itself, constitute evidence of a confirmed multi-planet system.
+PROGRESS_LOG.md: 82: - Shared TICs: 263.
+PROGRESS_LOG.md: 83: - Records within shared TIC groups: 603.
+PROGRESS_LOG.md: 84: - Additional records after the first TOI associated with each TIC: 340.
+PROGRESS_LOG.md: 85: - Unique TICs calculated for the snapshot: 7,835 (`8,175 - 340`).
+PROGRESS_LOG.md: 86: - Fraction of records belonging to shared TIC groups: 7.38% (`603 / 8,175`).
+PROGRESS_LOG.md: 88: - Interpretation: Shared TICs may represent multiple signals associated with the same star and must not be removed.
+PROGRESS_LOG.md: 134: - Evidence: High coverage of orbital period, epoch, duration, transit depth, TESS magnitude, and period and epoch uncertainties.
+PROGRESS_LOG.md: 153: - Dependencies installed automatically:
+PROGRESS_LOG.md: 289: - Transit-depth unit: parts per million.
+PROGRESS_LOG.md: 290: - Transit-depth coverage: 8,175 records.
+PROGRESS_LOG.md: 291: - Transit-depth uncertainty coverage: 8,166 records; 9 missing.
+PROGRESS_LOG.md: 292: - Transit-depth range: 24.5834929 to 767,910.313098 ppm.
+PROGRESS_LOG.md: 298: - Transit-depth error pairs compared: 8,166; discrepancies: 0.
+PROGRESS_LOG.md: 301: - Approved depth conversion: `depth_fraction = pl_trandep / 1e6`.
+PROGRESS_LOG.md: 302: - Approved uncertainty conversion: `sigma_depth_fraction = sigma_depth_ppm / 1e6`.
+PROGRESS_LOG.md: 303: - Missing depth uncertainties will not be imputed in the uncertainty-aware cohort.
+PROGRESS_LOG.md: 312: - Service: `Mast.Catalogs.Filtered.Tic.Rows`.
+PROGRESS_LOG.md: 313: - Pilot target: TOI 1000.01, TIC 50365310.
+PROGRESS_LOG.md: 315: - Purpose: audit the availability of multiband photometry and stellar parameters without downloading light curves or the full TIC.
+PROGRESS_LOG.md: 326: - Result: the TIC provides useful multiband data, but Sloan-like photometry required for a direct Sinistro i-band calibration is not guaranteed.
+PROGRESS_LOG.md: 327: - Limitation: one TIC is insufficient to estimate catalog-wide photometric coverage.
+PROGRESS_LOG.md: 329: - Next step: construct a small stratified TIC pilot sample and quantify photometric-field coverage before deciding on the ground-based transformation model.
+PROGRESS_LOG.md: 331: ## 2026-12-02 | Session 3H | Stratified TIC Photometric-Coverage Pilot
+PROGRESS_LOG.md: 335: - Service: `Mast.Catalogs.Filtered.Tic.Rows`.
+PROGRESS_LOG.md: 336: - Requested unique TICs: 45.
+PROGRESS_LOG.md: 339: - Selection design: deterministic stratification by TESS magnitude, effective temperature, transit depth, hemisphere, and shared-TIC status.
+PROGRESS_LOG.md: 352: - Output table: `results/tables/tic_photometry_coverage.csv`.
+PROGRESS_LOG.md: 353: - Report: `results/reports/tic_stratified_pilot_report.md`.
+PROGRESS_LOG.md: 354: - Next step: inspect optical-band coverage and select the ground-based calibration pathway.
+PROGRESS_LOG.md: 359: - Pilot file: `data/metadata/tic_stratified_pilot_20261204T222405Z.csv`.
+PROGRESS_LOG.md: 360: - Pilot size: 45 unique TIC hosts.
+PROGRESS_LOG.md: 379: - Data-quality correction: the earlier zero-coverage result for stellar parameters was an extraction artifact because the first pilot CSV did not retain the TIC stellar-parameter columns.
+PROGRESS_LOG_before_format_fix.md: 6: - Completed: Full project structure, thematic proposal, master documents, research questions, preliminary protocol, and initial literature matrix.
+PROGRESS_LOG_before_format_fix.md: 11: - Next step: Build a systematic literature matrix and an observational decision table before downloading data.
+PROGRESS_LOG_before_format_fix.md: 21: - Status: The program was installed and syntactically validated; execution remained pending.
+PROGRESS_LOG_before_format_fix.md: 73: - Provisional interpretation: Repeated identifiers must not be removed automatically. Shared TICs group multiple TOI records associated with the same star, but this grouping does not, by itself, constitute evidence of a confirmed multi-planet system.
+PROGRESS_LOG_before_format_fix.md: 82: - Shared TICs: 263.
+PROGRESS_LOG_before_format_fix.md: 83: - Records within shared TIC groups: 603.
+PROGRESS_LOG_before_format_fix.md: 84: - Additional records after the first TOI associated with each TIC: 340.
+PROGRESS_LOG_before_format_fix.md: 85: - Unique TICs calculated for the snapshot: 7,835 (`8,175 - 340`).
+PROGRESS_LOG_before_format_fix.md: 86: - Fraction of records belonging to shared TIC groups: 7.38% (`603 / 8,175`).
+PROGRESS_LOG_before_format_fix.md: 88: - Interpretation: Shared TICs may represent multiple signals associated with the same star and must not be removed.
+PROGRESS_LOG_before_format_fix.md: 134: - Evidence: High coverage of orbital period, epoch, duration, transit depth, TESS magnitude, and period and epoch uncertainties.
+PROGRESS_LOG_before_format_fix.md: 153: - Dependencies installed automatically:
+PROGRESS_LOG_before_format_fix.md: 245: - Transit-depth unit: parts per million.
+PROGRESS_LOG_before_format_fix.md: 246: - Transit-depth coverage: 8,175 records.
+PROGRESS_LOG_before_format_fix.md: 247: - Transit-depth uncertainty coverage: 8,166 records; 9 missing.
+PROGRESS_LOG_before_format_fix.md: 248: - Transit-depth range: 24.5834929 to 767,910.313098 ppm.
+PROGRESS_LOG_before_format_fix.md: 254: - Transit-depth error pairs compared: 8,166; discrepancies: 0.
+PROGRESS_LOG_before_format_fix.md: 257: - Approved depth conversion: `depth_fraction = pl_trandep / 1e6`.
+PROGRESS_LOG_before_format_fix.md: 258: - Approved uncertainty conversion: `sigma_depth_fraction = sigma_depth_ppm / 1e6`.
+PROGRESS_LOG_before_format_fix.md: 259: - Missing depth uncertainties will not be imputed in the uncertainty-aware cohort.
+PROGRESS_LOG_before_format_fix.md: 263: Transit-depth error pairs compared: 8,166; discrepancies: 0.
+PROGRESS_LOG_before_format_fix.md: 270: - Service: `Mast.Catalogs.Filtered.Tic.Rows`.
+PROGRESS_LOG_before_format_fix.md: 271: - Pilot target: TOI 1000.01, TIC 50365310.
+PROGRESS_LOG_before_format_fix.md: 273: - Purpose: audit the availability of multiband photometry and stellar parameters without downloading light curves or the full TIC.
+PROGRESS_LOG_before_format_fix.md: 284: - Result: the TIC provides useful multiband data, but Sloan-like photometry required for a direct Sinistro i-band calibration is not guaranteed.
+PROGRESS_LOG_before_format_fix.md: 285: - Limitation: one TIC is insufficient to estimate catalog-wide photometric coverage.
+PROGRESS_LOG_before_format_fix.md: 287: - Next step: construct a small stratified TIC pilot sample and quantify photometric-field coverage before deciding on the ground-based transformation model.
+PROGRESS_LOG_before_format_fix.md: 289: ## 2026-12-02 | Session 3G | Stratified TIC Photometric-Coverage Pilot
+PROGRESS_LOG_before_format_fix.md: 293: - Service: `Mast.Catalogs.Filtered.Tic.Rows`.
+PROGRESS_LOG_before_format_fix.md: 294: - Requested unique TICs: 45.
+PROGRESS_LOG_before_format_fix.md: 297: - Selection design: deterministic stratification by TESS magnitude, effective temperature, transit depth, hemisphere, and shared-TIC status.
+PROGRESS_LOG_before_format_fix.md: 310: - Output table: `results/tables/tic_photometry_coverage.csv`.
+PROGRESS_LOG_before_format_fix.md: 311: - Report: `results/reports/tic_stratified_pilot_report.md`.
+PROGRESS_LOG_before_format_fix.md: 312: - Next step: inspect optical-band coverage and select the ground-based calibration pathway.
+PROJECT_MASTER.md: 11: - Programmatic acquisition of the NASA Exoplanet Archive TOI table.
+PROJECT_MASTER.md: 44: The framework will keep the following components conceptually and mathematically separate:
+PROJECT_MASTER.md: 59: The current TOI snapshot was retrieved programmatically through TAP using:
+README.md: 3: Proyecto reproducible para priorización física, estadística y multiobjetivo de candidatos TOI.
+README.md: 30: ## Política de reproducibilidad
+README.md: 52: - Programmatic acquisition of the NASA Exoplanet Archive TOI table.
+README.md: 231: │   ├── 06_mathematical_model.md
+README.md: 234: │   └── 09_article_structure.md
+README.md: 283: The current TOI snapshot was retrieved programmatically through TAP using:
+README.md: 387: 5. Record random seeds when stochastic methods are used.
+README.md: 392: 10. Validate important mathematical transformations with automated tests.
+REFERENCES.md: 3: > Verified seed bibliography. The complete literature matrix and critical assessment are maintained in `docs/02_literature_review.md`.
+REFERENCES.md: 21: - Scientific relevance: Documents programmatic access through TAP, ADQL query construction, response formats, and archive-table access.
+RESEARCH_QUESTIONS.md: 11: 2. Under which conditions does the linear approximation for transit-depth uncertainty become inadequate, requiring asymmetric propagation, Monte Carlo simulation, or a more complete transit model?
+RESEARCH_QUESTIONS.md: 15: 4. What advantage does a Pareto-based multiobjective framework provide over conventional rankings based on transit depth, TESS magnitude, transit signal-to-noise ratio, observational cost, or weighted aggregate scores?
+RESEARCH_QUESTIONS.md: 31: 11. How does preserving multiple TOIs associated with the same TIC affect candidate-level prioritization and the potential modeling of shared stellar-level observing costs?
+RESEARCH_QUESTIONS.md: 35: 12. Under the reference 1-meter photometric scenario, which TOIs are expected to produce a measurable transit signal after accounting for transit depth, stellar brightness, exposure time, instrumental noise, sky background, scintillation, and saturation?
+RESEARCH_QUESTIONS.md: 41: 15. Which candidates are ephemeris-degraded but not practically detectable, and which candidates are readily detectable but offer limited scientific benefit from an additional observation?
+RESEARCH_QUESTIONS.md: 45: 16. What measurable scientific result should define the benefit of a successful follow-up observation: reduction in future transit-time uncertainty, recovery of a previously degraded ephemeris, improvement in transit-depth precision, or another explicitly defined outcome?
+RESEARCH_QUESTIONS.md: 51: 19. Does expected scientific benefit per hour provide a more useful decision criterion than transit depth, TESS magnitude, nominal SNR, or ephemeris uncertainty considered separately?
+RESEARCH_QUESTIONS.md: 79: 24. How should shared costs be represented when multiple TOIs are associated with the same TIC and a single stellar observation may provide information about more than one candidate?
+RESEARCH_QUESTIONS.md: 87: 27. Which validation outcome is scientifically appropriate for the selected follow-up modality, and why should later planetary confirmation not automatically be treated as evidence of successful ephemeris-refinement prioritization?
+data\metadata\tic_pilot_50365310_manifest.json: 6: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+data\metadata\tic_pilot_50365310_manifest.json: 25: "tic_id": 50365310,
+data\metadata\tic_pilot_50365310_manifest.json: 64: "pilot_csv": "data/metadata/tic_pilot_50365310.csv",
+data\metadata\tic_pilot_50365310_manifest.json: 66: "schema_report": "results/reports/tic_pilot_50365310_schema.txt",
+data\metadata\tic_stratified_pilot_20261202T162820Z.csv: 1: selection_index,toi,tic_id,toi_tmag,toi_teff,toi_depth_ppm,toi_ra_deg,toi_dec_deg,stratum_tmag,stratum_teff,stratum_depth,hemisphere,shared_tic,tic_multiplicity_records,tic_ID,tic_Tmag,tic_e_Tmag,tic_GAIAmag,tic_e_GAIAmag,tic_Bmag,tic_e_Bmag,tic_Vmag,tic_e_Vmag,tic_umag,tic_e_umag,tic_gmag,tic_e_gmag,tic_rmag,tic_e_rmag,tic_imag,tic_e_imag,tic_zmag,tic_e_zmag,tic_Jmag,tic_e_Jmag,tic_Hmag,tic_e_Hmag,tic_Kmag,tic_e_Kmag,tic_Teff,tic_e_Teff,tic_ebv,tic_e_ebv,tic_contratio,tic_numcont,tic_ra,tic_dec,tic_version
+data\metadata\tic_stratified_pilot_20261202T162846Z.csv: 1: selection_index,toi,tic_id,toi_tmag,toi_teff,toi_depth_ppm,toi_ra_deg,toi_dec_deg,stratum_tmag,stratum_teff,stratum_depth,hemisphere,shared_tic,tic_multiplicity_records,tic_ID,tic_Tmag,tic_e_Tmag,tic_GAIAmag,tic_e_GAIAmag,tic_Bmag,tic_e_Bmag,tic_Vmag,tic_e_Vmag,tic_umag,tic_e_umag,tic_gmag,tic_e_gmag,tic_rmag,tic_e_rmag,tic_imag,tic_e_imag,tic_zmag,tic_e_zmag,tic_Jmag,tic_e_Jmag,tic_Hmag,tic_e_Hmag,tic_Kmag,tic_e_Kmag,tic_Teff,tic_e_Teff,tic_ebv,tic_e_ebv,tic_contratio,tic_numcont,tic_ra,tic_dec,tic_version
+data\metadata\tic_stratified_pilot_20261204T220740Z.csv: 1: selection_index,toi,tic_id,toi_tmag,toi_teff,toi_depth_ppm,toi_ra_deg,toi_dec_deg,stratum_tmag,stratum_teff,stratum_depth,hemisphere,shared_tic,tic_multiplicity_records,tic_ID,tic_Tmag,tic_e_Tmag,tic_GAIAmag,tic_e_GAIAmag,tic_Bmag,tic_e_Bmag,tic_Vmag,tic_e_Vmag,tic_umag,tic_e_umag,tic_gmag,tic_e_gmag,tic_rmag,tic_e_rmag,tic_imag,tic_e_imag,tic_zmag,tic_e_zmag,tic_Jmag,tic_e_Jmag,tic_Hmag,tic_e_Hmag,tic_Kmag,tic_e_Kmag,tic_Teff,tic_e_Teff,tic_logg,tic_e_logg,tic_rad,tic_e_rad,tic_mass,tic_e_mass,tic_lum,tic_e_lum,tic_ebv,tic_e_ebv,tic_contratio,tic_numcont,tic_ra,tic_dec,tic_version
+data\metadata\tic_stratified_pilot_20261204T222405Z.csv: 1: selection_index,toi,tic_id,toi_tmag,toi_teff,toi_depth_ppm,toi_ra_deg,toi_dec_deg,stratum_tmag,stratum_teff,stratum_depth,hemisphere,shared_tic,tic_multiplicity_records,tic_ID,tic_Tmag,tic_e_Tmag,tic_GAIAmag,tic_e_GAIAmag,tic_Bmag,tic_e_Bmag,tic_Vmag,tic_e_Vmag,tic_umag,tic_e_umag,tic_gmag,tic_e_gmag,tic_rmag,tic_e_rmag,tic_imag,tic_e_imag,tic_zmag,tic_e_zmag,tic_Jmag,tic_e_Jmag,tic_Hmag,tic_e_Hmag,tic_Kmag,tic_e_Kmag,tic_Teff,tic_e_Teff,tic_logg,tic_e_logg,tic_rad,tic_e_rad,tic_mass,tic_e_mass,tic_lum,tic_e_lum,tic_MH,tic_e_MH,tic_ebv,tic_e_ebv,tic_contratio,tic_numcont,tic_ra,tic_dec,tic_version
+data\metadata\tic_stratified_pilot_failures_20261202T162820Z.csv: 1: selection_index,toi,tic_id,error
+data\metadata\tic_stratified_pilot_failures_20261202T162846Z.csv: 1: selection_index,toi,tic_id,error
+data\metadata\tic_stratified_pilot_failures_20261204T220740Z.csv: 1: selection_index,toi,tic_id,error
+data\metadata\tic_stratified_pilot_failures_20261204T222405Z.csv: 1: selection_index,toi,tic_id,error
+data\metadata\tic_stratified_pilot_manifest_20261202T162820Z.json: 5: "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+data\metadata\tic_stratified_pilot_manifest_20261202T162820Z.json: 10: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+data\metadata\tic_stratified_pilot_manifest_20261202T162820Z.json: 11: "sample_file": "data/metadata/tic_stratified_pilot_20261202T162820Z.csv",
+data\metadata\tic_stratified_pilot_manifest_20261202T162820Z.json: 13: "coverage_file": "results/tables/tic_photometry_coverage.csv",
+data\metadata\tic_stratified_pilot_manifest_20261202T162820Z.json: 14: "report": "results/reports/tic_stratified_pilot_report.md",
+data\metadata\tic_stratified_pilot_manifest_20261202T162846Z.json: 5: "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+data\metadata\tic_stratified_pilot_manifest_20261202T162846Z.json: 10: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+data\metadata\tic_stratified_pilot_manifest_20261202T162846Z.json: 11: "sample_file": "data/metadata/tic_stratified_pilot_20261202T162846Z.csv",
+data\metadata\tic_stratified_pilot_manifest_20261202T162846Z.json: 13: "coverage_file": "results/tables/tic_photometry_coverage.csv",
+data\metadata\tic_stratified_pilot_manifest_20261202T162846Z.json: 14: "report": "results/reports/tic_stratified_pilot_report.md",
+data\metadata\tic_stratified_pilot_manifest_20261204T220740Z.json: 5: "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+data\metadata\tic_stratified_pilot_manifest_20261204T220740Z.json: 10: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+data\metadata\tic_stratified_pilot_manifest_20261204T220740Z.json: 11: "sample_file": "data/metadata/tic_stratified_pilot_20261204T220740Z.csv",
+data\metadata\tic_stratified_pilot_manifest_20261204T220740Z.json: 13: "coverage_file": "results/tables/tic_photometry_coverage.csv",
+data\metadata\tic_stratified_pilot_manifest_20261204T220740Z.json: 14: "report": "results/reports/tic_stratified_pilot_report.md",
+data\metadata\tic_stratified_pilot_manifest_20261204T222405Z.json: 5: "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+data\metadata\tic_stratified_pilot_manifest_20261204T222405Z.json: 10: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+data\metadata\tic_stratified_pilot_manifest_20261204T222405Z.json: 11: "sample_file": "data/metadata/tic_stratified_pilot_20261204T222405Z.csv",
+data\metadata\tic_stratified_pilot_manifest_20261204T222405Z.json: 13: "coverage_file": "results/tables/tic_photometry_coverage.csv",
+data\metadata\tic_stratified_pilot_manifest_20261204T222405Z.json: 14: "report": "results/reports/tic_stratified_pilot_report.md",
+data\metadata\toi_schema_20261116T041825Z.csv: 2: "tid","int","TESS Input Catalog Identifier (TIC ID)",,
+data\metadata\toi_schema_20261116T041825Z.csv: 48: "pl_trandep","double","Planet Transit Depth Value","ppm",
+data\metadata\toi_schema_20261116T041825Z.csv: 49: "pl_trandeperr1","double","Planet Transit Depth Upper Uncertainty","ppm",
+data\metadata\toi_schema_20261116T041825Z.csv: 50: "pl_trandeperr2","double","Planet Transit Depth Lower Uncertainty","ppm",
+data\metadata\toi_schema_20261116T041825Z.csv: 51: "pl_trandepsymerr","int","Planet Transit Depth Symmetric Error Flag",,
+data\metadata\toi_schema_20261116T041825Z.csv: 52: "pl_trandeplim","int","Planet Transit Depth Limit Flag",,
+data\processed\toi_ephemeris_cohort.csv: 1: tid,toi,toidisplay,toipfx,ctoi_alias,pl_pnum,tfopwg_disp,st_tmag,st_tmagerr1,st_tmagerr2,st_tmagsymerr,st_tmaglim,rastr,ra,raerr1,raerr2,rasymerr,decstr,dec,decerr1,decerr2,decsymerr,st_pmra,st_pmraerr1,st_pmraerr2,st_pmrasymerr,st_pmralim,st_pmdec,st_pmdecerr1,st_pmdecerr2,st_pmdecsymerr,st_pmdeclim,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_tranmidsymerr,pl_tranmidlim,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_orbpersymerr,pl_orbperlim,pl_trandurh,pl_trandurherr1,pl_trandurherr2,pl_trandurhsymerr,pl_trandurhlim,pl_trandep,pl_trandeperr1,pl_trandeperr2,pl_trandepsymerr,pl_trandeplim,pl_rade,pl_radeerr1,pl_radeerr2,pl_radesymerr,pl_radelim,pl_insol,pl_insolerr1,pl_insolerr2,pl_insolsymerr,pl_insollim,pl_eqt,pl_eqterr1,pl_eqterr2,pl_eqtsymerr,pl_eqtlim,st_dist,st_disterr1,st_disterr2,st_distsymerr,st_distlim,st_teff,st_tefferr1,st_tefferr2,st_teffsymerr,st_tefflim,st_logg,st_loggerr1,st_loggerr2,st_loggsymerr,st_logglim,st_rad,st_raderr1,st_raderr2,st_radsymerr,st_radlim,sectors,toi_created,rowupdate,release_date,period_days,epoch_bjd,sigma_period_days,sigma_epoch_days,eligible_ephemeris,exclusion_reason,h1y_target_jd_tdb,h1y_cycles,h1y_predicted_transit_bjd,h1y_gap_after_target_days,h1y_boundary_sensitive,h1y_sigma_days_rho_m0.9,h1y_sigma_hours_rho_m0.9,h1y_sigma_days_rho_m0.5,h1y_sigma_hours_rho_m0.5,h1y_sigma_days_rho_p0.0,h1y_sigma_hours_rho_p0.0,h1y_sigma_days_rho_p0.5,h1y_sigma_hours_rho_p0.5,h1y_sigma_days_rho_p0.9,h1y_sigma_hours_rho_p0.9,h1y_window_3sigma_hours_rho_p0.0,h3y_target_jd_tdb,h3y_cycles,h3y_predicted_transit_bjd,h3y_gap_after_target_days,h3y_boundary_sensitive,h3y_sigma_days_rho_m0.9,h3y_sigma_hours_rho_m0.9,h3y_sigma_days_rho_m0.5,h3y_sigma_hours_rho_m0.5,h3y_sigma_days_rho_p0.0,h3y_sigma_hours_rho_p0.0,h3y_sigma_days_rho_p0.5,h3y_sigma_hours_rho_p0.5,h3y_sigma_days_rho_p0.9,h3y_sigma_hours_rho_p0.9,h3y_window_3sigma_hours_rho_p0.0,h5y_target_jd_tdb,h5y_cycles,h5y_predicted_transit_bjd,h5y_gap_after_target_days,h5y_boundary_sensitive,h5y_sigma_days_rho_m0.9,h5y_sigma_hours_rho_m0.9,h5y_sigma_days_rho_m0.5,h5y_sigma_hours_rho_m0.5,h5y_sigma_days_rho_p0.0,h5y_sigma_hours_rho_p0.0,h5y_sigma_days_rho_p0.5,h5y_sigma_hours_rho_p0.5,h5y_sigma_days_rho_p0.9,h5y_sigma_hours_rho_p0.9,h5y_window_3sigma_hours_rho_p0.0
+data\processed\toi_observational_cost.csv: 1: tid,toi,toidisplay,toipfx,ctoi_alias,pl_pnum,tfopwg_disp,st_tmag,st_tmagerr1,st_tmagerr2,st_tmagsymerr,st_tmaglim,rastr,ra,raerr1,raerr2,rasymerr,decstr,dec,decerr1,decerr2,decsymerr,st_pmra,st_pmraerr1,st_pmraerr2,st_pmrasymerr,st_pmralim,st_pmdec,st_pmdecerr1,st_pmdecerr2,st_pmdecsymerr,st_pmdeclim,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_tranmidsymerr,pl_tranmidlim,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_orbpersymerr,pl_orbperlim,pl_trandurh,pl_trandurherr1,pl_trandurherr2,pl_trandurhsymerr,pl_trandurhlim,pl_trandep,pl_trandeperr1,pl_trandeperr2,pl_trandepsymerr,pl_trandeplim,pl_rade,pl_radeerr1,pl_radeerr2,pl_radesymerr,pl_radelim,pl_insol,pl_insolerr1,pl_insolerr2,pl_insolsymerr,pl_insollim,pl_eqt,pl_eqterr1,pl_eqterr2,pl_eqtsymerr,pl_eqtlim,st_dist,st_disterr1,st_disterr2,st_distsymerr,st_distlim,st_teff,st_tefferr1,st_tefferr2,st_teffsymerr,st_tefflim,st_logg,st_loggerr1,st_loggerr2,st_loggsymerr,st_logglim,st_rad,st_raderr1,st_raderr2,st_radsymerr,st_radlim,sectors,toi_created,rowupdate,release_date,period_days,epoch_bjd,sigma_period_days,sigma_epoch_days,eligible_ephemeris,exclusion_reason,h1y_target_jd_tdb,h1y_cycles,h1y_predicted_transit_bjd,h1y_gap_after_target_days,h1y_boundary_sensitive,h1y_sigma_days_rho_m0.9,h1y_sigma_hours_rho_m0.9,h1y_sigma_days_rho_m0.5,h1y_sigma_hours_rho_m0.5,h1y_sigma_days_rho_p0.0,h1y_sigma_hours_rho_p0.0,h1y_sigma_days_rho_p0.5,h1y_sigma_hours_rho_p0.5,h1y_sigma_days_rho_p0.9,h1y_sigma_hours_rho_p0.9,h1y_window_3sigma_hours_rho_p0.0,h3y_target_jd_tdb,h3y_cycles,h3y_predicted_transit_bjd,h3y_gap_after_target_days,h3y_boundary_sensitive,h3y_sigma_days_rho_m0.9,h3y_sigma_hours_rho_m0.9,h3y_sigma_days_rho_m0.5,h3y_sigma_hours_rho_m0.5,h3y_sigma_days_rho_p0.0,h3y_sigma_hours_rho_p0.0,h3y_sigma_days_rho_p0.5,h3y_sigma_hours_rho_p0.5,h3y_sigma_days_rho_p0.9,h3y_sigma_hours_rho_p0.9,h3y_window_3sigma_hours_rho_p0.0,h5y_target_jd_tdb,h5y_cycles,h5y_predicted_transit_bjd,h5y_gap_after_target_days,h5y_boundary_sensitive,h5y_sigma_days_rho_m0.9,h5y_sigma_hours_rho_m0.9,h5y_sigma_days_rho_m0.5,h5y_sigma_hours_rho_m0.5,h5y_sigma_days_rho_p0.0,h5y_sigma_hours_rho_p0.0,h5y_sigma_days_rho_p0.5,h5y_sigma_hours_rho_p0.5,h5y_sigma_days_rho_p0.9,h5y_sigma_hours_rho_p0.9,h5y_window_3sigma_hours_rho_p0.0,eligible_coverage_cost,coverage_cost_exclusion_reason,duration_hours_used,h1y_coverage_hours_k1,h1y_coverage_hours_k2,h1y_coverage_hours_k3,h1y_coverage_hours_base,h1y_coverage_bin_base,h1y_resource_hours_eff50,h1y_resource_hours_eff70,h1y_resource_hours_eff90,h3y_coverage_hours_k1,h3y_coverage_hours_k2,h3y_coverage_hours_k3,h3y_coverage_hours_base,h3y_coverage_bin_base,h3y_resource_hours_eff50,h3y_resource_hours_eff70,h3y_resource_hours_eff90,h5y_coverage_hours_k1,h5y_coverage_hours_k2,h5y_coverage_hours_k3,h5y_coverage_hours_base,h5y_coverage_bin_base,h5y_resource_hours_eff50,h5y_resource_hours_eff70,h5y_resource_hours_eff90
+data\raw\nasa_exoplanet_archive\toi_20261116T041825Z.csv: 1: tid,toi,toidisplay,toipfx,ctoi_alias,pl_pnum,tfopwg_disp,st_tmag,st_tmagerr1,st_tmagerr2,st_tmagsymerr,st_tmaglim,rastr,ra,raerr1,raerr2,rasymerr,decstr,dec,decerr1,decerr2,decsymerr,st_pmra,st_pmraerr1,st_pmraerr2,st_pmrasymerr,st_pmralim,st_pmdec,st_pmdecerr1,st_pmdecerr2,st_pmdecsymerr,st_pmdeclim,pl_tranmid,pl_tranmiderr1,pl_tranmiderr2,pl_tranmidsymerr,pl_tranmidlim,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_orbpersymerr,pl_orbperlim,pl_trandurh,pl_trandurherr1,pl_trandurherr2,pl_trandurhsymerr,pl_trandurhlim,pl_trandep,pl_trandeperr1,pl_trandeperr2,pl_trandepsymerr,pl_trandeplim,pl_rade,pl_radeerr1,pl_radeerr2,pl_radesymerr,pl_radelim,pl_insol,pl_insolerr1,pl_insolerr2,pl_insolsymerr,pl_insollim,pl_eqt,pl_eqterr1,pl_eqterr2,pl_eqtsymerr,pl_eqtlim,st_dist,st_disterr1,st_disterr2,st_distsymerr,st_distlim,st_teff,st_tefferr1,st_tefferr2,st_teffsymerr,st_tefflim,st_logg,st_loggerr1,st_loggerr2,st_loggsymerr,st_logglim,st_rad,st_raderr1,st_raderr2,st_radsymerr,st_radlim,sectors,toi_created,rowupdate,release_date
+docs\00_research_proposal.md: 26: 1. Consultar programáticamente candidatos TOI y parámetros de sus estrellas.
+docs\00_research_proposal.md: 54: Desarrollar un sistema de priorización observacional física y estadísticamente justificable que equilibre detectabilidad, incertidumbre y costos y demuestre ventajas frente a métricas heurísticas tradicionales.
+docs\05_methodology.md: 2: Revisión, diseño observacional, cohorte temporal, ingestión versionada, modelo físico/estadístico, optimización, validación retrospectiva, comparación y robustez.
+docs\06_mathematical_model.md: 1: # Modelo matemático
+docs\07_instrument_model.md: 13: The benchmark uses the Las Cumbres Observatory 1-m telescope class with the Sinistro fast-cadence `central_2k_2x2` readout mode. Official instrument values are stored separately from study assumptions in `config/instrument_lco_1m_sinistro_reference.json`.
+docs\09_article_structure.md: 2: Abstract; Keywords; Introduction; Related Work; Data; Physical and Statistical Model; Optimization; Experimental Design; Results; Validation; Discussion; Limitations; Conclusions; References; Supplement.
+results\reports\session_01_file_inventory.txt: 13: /mnt/data/TESS_Prioritization_Q1/docs/06_mathematical_model.md
+results\reports\session_01_file_inventory.txt: 16: /mnt/data/TESS_Prioritization_Q1/docs/09_article_structure.md
+results\reports\tic_pilot_50365310_schema.txt: 1: MAST TIC HTTP pilot query
+results\reports\tic_pilot_50365310_schema.txt: 4: tic_id: 50365310
+results\reports\tic_stratified_pilot_report.md: 1: # Stratified TIC pilot report
+results\reports\tic_stratified_pilot_report.md: 4: - Requested TICs: **45**
+results\reports\tic_stratified_pilot_report.md: 5: - Successful TICs: **45**
+results\reports\tic_stratified_pilot_report.md: 6: - Failed TICs: **0**
+results\reports\tic_stratified_pilot_report.md: 90: This pilot measures field availability in a deterministic stratified sample. It does not estimate full-catalog coverage and does not define detectability or priority.
+results\reports\toi_quality_report.md: 31: - `pl_trandep`: 8175/8175 present; 0.0% missing; unit `ppm`
+results\tables\photometric_transformation_applicability.csv: 1: toi,tic_id,eligible_color_domain,reason,bv0,jh0,hk0
+results\tables\photometric_transformation_stellar_class.csv: 1: toi,tic_id,tic_logg,gravity_class,eligible_color_domain,candidate_for_dwarf_transformation
+results\tables\toi_column_audit.csv: 2: tid,int,,TESS Input Catalog Identifier (TIC ID),8175,8175,0,0.0,7835,8175,2876.0,2041563029.0
+results\tables\toi_column_audit.csv: 49: pl_trandep,double,ppm,Planet Transit Depth Value,8175,8175,0,0.0,6387,8175,24.5834929,767910.313098
+results\tables\toi_column_audit.csv: 50: pl_trandeperr1,double,ppm,Planet Transit Depth Upper Uncertainty,8175,8166,9,0.1101,8161,8166,0.0125358,1248069.7185699
+results\tables\toi_column_audit.csv: 51: pl_trandeperr2,double,ppm,Planet Transit Depth Lower Uncertainty,8175,8166,9,0.1101,8161,8166,-1248069.7185699,-0.0125358
+results\tables\toi_column_audit.csv: 52: pl_trandepsymerr,int,,Planet Transit Depth Symmetric Error Flag,8175,8175,0,0.0,1,8175,1.0,1.0
+results\tables\toi_column_audit.csv: 53: pl_trandeplim,int,,Planet Transit Depth Limit Flag,8175,8175,0,0.0,1,8175,0.0,0.0
+results\tables\toi_key_parameter_coverage.csv: 3: tid,8175,0.0,,TESS Input Catalog Identifier (TIC ID)
+results\tables\toi_key_parameter_coverage.csv: 14: pl_trandep,8175,0.0,ppm,Planet Transit Depth Value
+results\tables\toi_missingness.csv: 51: pl_trandeperr1,9,0.1101,8166
+results\tables\toi_missingness.csv: 52: pl_trandeperr2,9,0.1101,8166
+results\tables\toi_missingness.csv: 77: pl_trandep,0,0.0,8175
+results\tables\toi_missingness.csv: 78: pl_trandepsymerr,0,0.0,8175
+results\tables\toi_missingness.csv: 79: pl_trandeplim,0,0.0,8175
+src\data_cleaning.py: 81: "pl_orbper":lambda x:x<=0,"pl_trandurh":lambda x:x<=0,"pl_trandep":lambda x:x<0,
+src\data_cleaning.py: 95: key_candidates=["toi","tid","tfopwg_disp","pl_orbper","pl_orbpererr1","pl_orbpererr2","pl_tranmid","pl_tranmiderr1","pl_tranmiderr2","pl_trandurh","pl_trandurherr1","pl_trandurherr2","pl_trandep","pl_rade","pl_radeerr1","pl_radeerr2","st_rad","st_raderr1","st_raderr2","st_tmag"]
+src\uncertainty.py: 97: # Analytical target instant in TDB. This is JD_TDB, not a target-specific
+tests\audit_photometric_transformation.py: 11: "data/metadata/tic_stratified_pilot_*.csv"
+tests\audit_photometric_transformation.py: 18: "No stratified TIC pilot CSV was found."
+tests\audit_photometric_transformation.py: 53: bmag = number(row.get("tic_Bmag"))
+tests\audit_photometric_transformation.py: 54: vmag = number(row.get("tic_Vmag"))
+tests\audit_photometric_transformation.py: 55: jmag = number(row.get("tic_Jmag"))
+tests\audit_photometric_transformation.py: 56: hmag = number(row.get("tic_Hmag"))
+tests\audit_photometric_transformation.py: 57: kmag = number(row.get("tic_Kmag"))
+tests\audit_photometric_transformation.py: 58: ebv = number(row.get("tic_ebv"))
+tests\audit_photometric_transformation.py: 77: "tic_id": row.get("tic_id"),
+tests\audit_photometric_transformation.py: 115: "tic_id": row.get("tic_id"),
+tests\audit_photometric_transformation.py: 143: "tic_id",
+tests\audit_tic_metallicity.py: 1: """Audit metallicity coverage in the latest stratified TIC pilot."""
+tests\audit_tic_metallicity.py: 12: "data/metadata/tic_stratified_pilot_*.csv"
+tests\audit_tic_metallicity.py: 19: "No stratified TIC pilot was found."
+tests\audit_tic_metallicity.py: 54: number(row.get("tic_MH"))
+tests\audit_tic_metallicity.py: 79: number(row.get("tic_e_MH"))
+tests\audit_tic_metallicity.py: 91: print("tic_MH present:", len(available))
+tests\audit_tic_metallicity.py: 92: print("tic_MH missing:", len(rows) - len(available))
+tests\audit_tic_metallicity.py: 94: "tic_MH min:",
+tests\audit_tic_metallicity.py: 98: "tic_MH max:",
+tests\audit_tic_metallicity.py: 112: print("tic_e_MH present:", len(error_available))
+tests\audit_tic_metallicity.py: 114: "tic_e_MH missing:",
+tests\audit_transformation_stellar_class.py: 12: "data/metadata/tic_stratified_pilot_*.csv"
+tests\audit_transformation_stellar_class.py: 19: "No stratified TIC pilot CSV was found."
+tests\audit_transformation_stellar_class.py: 66: str(row["tic_id"]): row
+tests\audit_transformation_stellar_class.py: 71: "tic_logg",
+tests\audit_transformation_stellar_class.py: 72: "tic_e_logg",
+tests\audit_transformation_stellar_class.py: 73: "tic_rad",
+tests\audit_transformation_stellar_class.py: 74: "tic_e_rad",
+tests\audit_transformation_stellar_class.py: 75: "tic_mass",
+tests\audit_transformation_stellar_class.py: 76: "tic_e_mass",
+tests\audit_transformation_stellar_class.py: 77: "tic_lum",
+tests\audit_transformation_stellar_class.py: 78: "tic_e_lum",
+tests\audit_transformation_stellar_class.py: 108: tic_id = str(row["tic_id"])
+tests\audit_transformation_stellar_class.py: 109: logg = number(row.get("tic_logg"))
+tests\audit_transformation_stellar_class.py: 112: tic_id,
+tests\audit_transformation_stellar_class.py: 134: "tic_id": tic_id,
+tests\audit_transformation_stellar_class.py: 135: "tic_logg": (
+tests\pilot_tic_query.py: 28: tic_id = int(float(first["tid"]))
+tests\pilot_tic_query.py: 30: print(f"Querying MAST TIC for TOI {toi}, TIC {tic_id}...")
+tests\pilot_tic_query.py: 32: table = Catalogs.query_criteria(catalog="Tic", ID=tic_id)
+tests\pilot_tic_query.py: 34: raise RuntimeError(f"Expected 1 TIC row for {tic_id}; received {len(table)}")
+tests\pilot_tic_query.py: 41: csv_path = metadata_dir / f"tic_pilot_{tic_id}.csv"
+tests\pilot_tic_query.py: 47: "MAST TIC pilot query",
+tests\pilot_tic_query.py: 50: f"tic_id: {tic_id}",
+tests\pilot_tic_query.py: 60: report_path = reports_dir / f"tic_pilot_{tic_id}_schema.txt"
+tests\pilot_tic_query.py: 66: "query": {"catalog": "Tic", "ID": tic_id},
+tests\pilot_tic_query.py: 68: "tic_id": tic_id,
+tests\pilot_tic_query.py: 76: manifest_path = metadata_dir / f"tic_pilot_{tic_id}_manifest.json"
+tests\pilot_tic_query.py: 82: "tic_id": tic_id,
+tests\pilot_tic_query_http.py: 1: """Low-volume TIC pilot query using the official MAST HTTP API.
+tests\pilot_tic_query_http.py: 5: one TIC only, downloads no light curves, and preserves provenance.
+tests\pilot_tic_query_http.py: 44: tic_id = int(float(first["tid"]))
+tests\pilot_tic_query_http.py: 47: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+tests\pilot_tic_query_http.py: 50: "filters": [{"paramName": "ID", "values": [str(tic_id)]}],
+tests\pilot_tic_query_http.py: 59: print(f"Querying official MAST API for TOI {toi}, TIC {tic_id}...")
+tests\pilot_tic_query_http.py: 77: raise RuntimeError(f"Expected 1 TIC row for {tic_id}; received {len(data)}")
+tests\pilot_tic_query_http.py: 88: csv_path = metadata_dir / f"tic_pilot_{tic_id}.csv"
+tests\pilot_tic_query_http.py: 95: report_path = reports_dir / f"tic_pilot_{tic_id}_schema.txt"
+tests\pilot_tic_query_http.py: 97: "MAST TIC HTTP pilot query",
+tests\pilot_tic_query_http.py: 100: f"tic_id: {tic_id}",
+tests\pilot_tic_query_http.py: 117: "tic_id": tic_id,
+tests\pilot_tic_query_http.py: 127: manifest_path = metadata_dir / f"tic_pilot_{tic_id}_manifest.json"
+tests\pilot_tic_query_http.py: 133: "tic_id": tic_id,
+tests\test_ephemeris_model.py: 1: """Pruebas de integridad y matematicas para la cohorte de efemerides TOI."""
+tests\test_observational_cost.py: 1: """Pruebas matematicas y de integridad del modelo de costo de cobertura."""
+tests\tic_stratified_pilot.py: 1: """Deterministic stratified pilot of the MAST TESS Input Catalog.
+tests\tic_stratified_pilot.py: 3: Selects 45 unique TIC hosts across Tmag, Teff, transit-depth, hemisphere, and
+tests\tic_stratified_pilot.py: 4: shared-TIC strata. Queries the official MAST HTTP API one TIC at a time with
+tests\tic_stratified_pilot.py: 58: def depth_bin(x):
+tests\tic_stratified_pilot.py: 66: def query_tic(session: requests.Session, tic_id: int) -> dict:
+tests\tic_stratified_pilot.py: 68: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+tests\tic_stratified_pilot.py: 71: "filters": [{"paramName": "ID", "values": [str(tic_id)]}],
+tests\tic_stratified_pilot.py: 93: raise RuntimeError(f"TIC {tic_id}: expected 1 row, received {len(data)}")
+tests\tic_stratified_pilot.py: 99: raise RuntimeError(f"TIC {tic_id} failed after {MAX_ATTEMPTS} attempts: {last_error}")
+tests\tic_stratified_pilot.py: 103: tic_counts = Counter(row["tid"] for row in rows)
+tests\tic_stratified_pilot.py: 106: tic = row["tid"]
+tests\tic_stratified_pilot.py: 107: tmag, teff, depth, dec = map(num, (row.get("st_tmag"), row.get("st_teff"), row.get("pl_trandep"), row.get("dec")))
+tests\tic_stratified_pilot.py: 108: if tic in unique or None in (tmag, teff, depth, dec):
+tests\tic_stratified_pilot.py: 114: "stratum_depth": depth_bin(depth),
+tests\tic_stratified_pilot.py: 116: "shared_tic": int(tic_counts[tic] > 1),
+tests\tic_stratified_pilot.py: 117: "tic_multiplicity_records": tic_counts[tic],
+tests\tic_stratified_pilot.py: 119: unique[tic] = candidate
+tests\tic_stratified_pilot.py: 123: key = (row["stratum_tmag"], row["stratum_teff"], row["stratum_depth"])
+tests\tic_stratified_pilot.py: 134: # Second pass: prioritize shared TICs not yet represented.
+tests\tic_stratified_pilot.py: 135: shared = sorted((r for r in unique.values() if r["shared_tic"] and r["tid"] not in used),
+tests\tic_stratified_pilot.py: 136: key=lambda r: (-r["tic_multiplicity_records"], int(float(r["tid"]))))
+tests\tic_stratified_pilot.py: 140: # Fill remaining slots by round-robin through strata, deterministic by TIC ID.
+tests\tic_stratified_pilot.py: 154: raise RuntimeError(f"Could select only {len(selected)} unique TICs")
+tests\tic_stratified_pilot.py: 180: tic_id = int(float(row["tid"]))
+tests\tic_stratified_pilot.py: 181: print(f"[{index:02d}/{len(selected)}] TIC {tic_id} (TOI {row['toi']})")
+tests\tic_stratified_pilot.py: 183: tic = query_tic(session, tic_id)
+tests\tic_stratified_pilot.py: 185: "selection_index": index, "toi": row["toi"], "tic_id": tic_id,
+tests\tic_stratified_pilot.py: 187: "toi_depth_ppm": row.get("pl_trandep", ""), "toi_ra_deg": row.get("ra", ""),
+tests\tic_stratified_pilot.py: 189: "stratum_teff": row["stratum_teff"], "stratum_depth": row["stratum_depth"],
+tests\tic_stratified_pilot.py: 190: "hemisphere": row["hemisphere"], "shared_tic": row["shared_tic"],
+tests\tic_stratified_pilot.py: 191: "tic_multiplicity_records": row["tic_multiplicity_records"],
+tests\tic_stratified_pilot.py: 193: for field in ["ID", *BANDS]: result[f"tic_{field}"] = tic.get(field)
+tests\tic_stratified_pilot.py: 196: failures.append({"selection_index": index, "toi": row["toi"], "tic_id": tic_id, "error": str(exc)})
+tests\tic_stratified_pilot.py: 201: sample_path = metadata / f"tic_stratified_pilot_{stamp}.csv"
+tests\tic_stratified_pilot.py: 202: fields = list(output[0]) if output else ["selection_index", "toi", "tic_id"]
+tests\tic_stratified_pilot.py: 204: failure_path = metadata / f"tic_stratified_pilot_failures_{stamp}.csv"
+tests\tic_stratified_pilot.py: 205: write_csv(failure_path, failures, ["selection_index", "toi", "tic_id", "error"])
+tests\tic_stratified_pilot.py: 209: values = [r.get(f"tic_{field}") for r in output]
+tests\tic_stratified_pilot.py: 213: coverage_path = tables / "tic_photometry_coverage.csv"
+tests\tic_stratified_pilot.py: 216: stratum_counts = Counter((r["stratum_tmag"], r["stratum_teff"], r["stratum_depth"], r["hemisphere"]) for r in output)
+tests\tic_stratified_pilot.py: 217: report_path = reports / "tic_stratified_pilot_report.md"
+tests\tic_stratified_pilot.py: 218: report = ["# Stratified TIC pilot report", "", f"- Generated UTC: `{datetime.now(timezone.utc).isoformat()}`",
+tests\tic_stratified_pilot.py: 219: f"- Requested TICs: **{len(selected)}**", f"- Successful TICs: **{len(output)}**",
+tests\tic_stratified_pilot.py: 220: f"- Failed TICs: **{len(failures)}**", "", "## Photometric coverage", ""]
+tests\tic_stratified_pilot.py: 225: "This pilot measures field availability in a deterministic stratified sample. It does not estimate full-catalog coverage and does not define detectability or priority."]
+tests\tic_stratified_pilot.py: 230: "source_sha256": sha256(raw), "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+tests\tic_stratified_pilot.py: 232: "service": "Mast.Catalogs.Filtered.Tic.Rows", "sample_file": sample_path.relative_to(root).as_posix(),
+tests\tic_stratified_pilot.py: 237: manifest_path = metadata / f"tic_stratified_pilot_manifest_{stamp}.json"
+tests\tic_stratified_pilot_before_metallicity.py: 1: """Deterministic stratified pilot of the MAST TESS Input Catalog.
+tests\tic_stratified_pilot_before_metallicity.py: 3: Selects 45 unique TIC hosts across Tmag, Teff, transit-depth, hemisphere, and
+tests\tic_stratified_pilot_before_metallicity.py: 4: shared-TIC strata. Queries the official MAST HTTP API one TIC at a time with
+tests\tic_stratified_pilot_before_metallicity.py: 58: def depth_bin(x):
+tests\tic_stratified_pilot_before_metallicity.py: 66: def query_tic(session: requests.Session, tic_id: int) -> dict:
+tests\tic_stratified_pilot_before_metallicity.py: 68: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+tests\tic_stratified_pilot_before_metallicity.py: 71: "filters": [{"paramName": "ID", "values": [str(tic_id)]}],
+tests\tic_stratified_pilot_before_metallicity.py: 93: raise RuntimeError(f"TIC {tic_id}: expected 1 row, received {len(data)}")
+tests\tic_stratified_pilot_before_metallicity.py: 99: raise RuntimeError(f"TIC {tic_id} failed after {MAX_ATTEMPTS} attempts: {last_error}")
+tests\tic_stratified_pilot_before_metallicity.py: 103: tic_counts = Counter(row["tid"] for row in rows)
+tests\tic_stratified_pilot_before_metallicity.py: 106: tic = row["tid"]
+tests\tic_stratified_pilot_before_metallicity.py: 107: tmag, teff, depth, dec = map(num, (row.get("st_tmag"), row.get("st_teff"), row.get("pl_trandep"), row.get("dec")))
+tests\tic_stratified_pilot_before_metallicity.py: 108: if tic in unique or None in (tmag, teff, depth, dec):
+tests\tic_stratified_pilot_before_metallicity.py: 114: "stratum_depth": depth_bin(depth),
+tests\tic_stratified_pilot_before_metallicity.py: 116: "shared_tic": int(tic_counts[tic] > 1),
+tests\tic_stratified_pilot_before_metallicity.py: 117: "tic_multiplicity_records": tic_counts[tic],
+tests\tic_stratified_pilot_before_metallicity.py: 119: unique[tic] = candidate
+tests\tic_stratified_pilot_before_metallicity.py: 123: key = (row["stratum_tmag"], row["stratum_teff"], row["stratum_depth"])
+tests\tic_stratified_pilot_before_metallicity.py: 134: # Second pass: prioritize shared TICs not yet represented.
+tests\tic_stratified_pilot_before_metallicity.py: 135: shared = sorted((r for r in unique.values() if r["shared_tic"] and r["tid"] not in used),
+tests\tic_stratified_pilot_before_metallicity.py: 136: key=lambda r: (-r["tic_multiplicity_records"], int(float(r["tid"]))))
+tests\tic_stratified_pilot_before_metallicity.py: 140: # Fill remaining slots by round-robin through strata, deterministic by TIC ID.
+tests\tic_stratified_pilot_before_metallicity.py: 154: raise RuntimeError(f"Could select only {len(selected)} unique TICs")
+tests\tic_stratified_pilot_before_metallicity.py: 180: tic_id = int(float(row["tid"]))
+tests\tic_stratified_pilot_before_metallicity.py: 181: print(f"[{index:02d}/{len(selected)}] TIC {tic_id} (TOI {row['toi']})")
+tests\tic_stratified_pilot_before_metallicity.py: 183: tic = query_tic(session, tic_id)
+tests\tic_stratified_pilot_before_metallicity.py: 185: "selection_index": index, "toi": row["toi"], "tic_id": tic_id,
+tests\tic_stratified_pilot_before_metallicity.py: 187: "toi_depth_ppm": row.get("pl_trandep", ""), "toi_ra_deg": row.get("ra", ""),
+tests\tic_stratified_pilot_before_metallicity.py: 189: "stratum_teff": row["stratum_teff"], "stratum_depth": row["stratum_depth"],
+tests\tic_stratified_pilot_before_metallicity.py: 190: "hemisphere": row["hemisphere"], "shared_tic": row["shared_tic"],
+tests\tic_stratified_pilot_before_metallicity.py: 191: "tic_multiplicity_records": row["tic_multiplicity_records"],
+tests\tic_stratified_pilot_before_metallicity.py: 193: for field in ["ID", *BANDS]: result[f"tic_{field}"] = tic.get(field)
+tests\tic_stratified_pilot_before_metallicity.py: 196: failures.append({"selection_index": index, "toi": row["toi"], "tic_id": tic_id, "error": str(exc)})
+tests\tic_stratified_pilot_before_metallicity.py: 201: sample_path = metadata / f"tic_stratified_pilot_{stamp}.csv"
+tests\tic_stratified_pilot_before_metallicity.py: 202: fields = list(output[0]) if output else ["selection_index", "toi", "tic_id"]
+tests\tic_stratified_pilot_before_metallicity.py: 204: failure_path = metadata / f"tic_stratified_pilot_failures_{stamp}.csv"
+tests\tic_stratified_pilot_before_metallicity.py: 205: write_csv(failure_path, failures, ["selection_index", "toi", "tic_id", "error"])
+tests\tic_stratified_pilot_before_metallicity.py: 209: values = [r.get(f"tic_{field}") for r in output]
+tests\tic_stratified_pilot_before_metallicity.py: 213: coverage_path = tables / "tic_photometry_coverage.csv"
+tests\tic_stratified_pilot_before_metallicity.py: 216: stratum_counts = Counter((r["stratum_tmag"], r["stratum_teff"], r["stratum_depth"], r["hemisphere"]) for r in output)
+tests\tic_stratified_pilot_before_metallicity.py: 217: report_path = reports / "tic_stratified_pilot_report.md"
+tests\tic_stratified_pilot_before_metallicity.py: 218: report = ["# Stratified TIC pilot report", "", f"- Generated UTC: `{datetime.now(timezone.utc).isoformat()}`",
+tests\tic_stratified_pilot_before_metallicity.py: 219: f"- Requested TICs: **{len(selected)}**", f"- Successful TICs: **{len(output)}**",
+tests\tic_stratified_pilot_before_metallicity.py: 220: f"- Failed TICs: **{len(failures)}**", "", "## Photometric coverage", ""]
+tests\tic_stratified_pilot_before_metallicity.py: 225: "This pilot measures field availability in a deterministic stratified sample. It does not estimate full-catalog coverage and does not define detectability or priority."]
+tests\tic_stratified_pilot_before_metallicity.py: 230: "source_sha256": sha256(raw), "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+tests\tic_stratified_pilot_before_metallicity.py: 232: "service": "Mast.Catalogs.Filtered.Tic.Rows", "sample_file": sample_path.relative_to(root).as_posix(),
+tests\tic_stratified_pilot_before_metallicity.py: 237: manifest_path = metadata / f"tic_stratified_pilot_manifest_{stamp}.json"
+tests\tic_stratified_pilot_before_stellar_fields.py: 1: """Deterministic stratified pilot of the MAST TESS Input Catalog.
+tests\tic_stratified_pilot_before_stellar_fields.py: 3: Selects 45 unique TIC hosts across Tmag, Teff, transit-depth, hemisphere, and
+tests\tic_stratified_pilot_before_stellar_fields.py: 4: shared-TIC strata. Queries the official MAST HTTP API one TIC at a time with
+tests\tic_stratified_pilot_before_stellar_fields.py: 57: def depth_bin(x):
+tests\tic_stratified_pilot_before_stellar_fields.py: 65: def query_tic(session: requests.Session, tic_id: int) -> dict:
+tests\tic_stratified_pilot_before_stellar_fields.py: 67: "service": "Mast.Catalogs.Filtered.Tic.Rows",
+tests\tic_stratified_pilot_before_stellar_fields.py: 70: "filters": [{"paramName": "ID", "values": [str(tic_id)]}],
+tests\tic_stratified_pilot_before_stellar_fields.py: 92: raise RuntimeError(f"TIC {tic_id}: expected 1 row, received {len(data)}")
+tests\tic_stratified_pilot_before_stellar_fields.py: 98: raise RuntimeError(f"TIC {tic_id} failed after {MAX_ATTEMPTS} attempts: {last_error}")
+tests\tic_stratified_pilot_before_stellar_fields.py: 102: tic_counts = Counter(row["tid"] for row in rows)
+tests\tic_stratified_pilot_before_stellar_fields.py: 105: tic = row["tid"]
+tests\tic_stratified_pilot_before_stellar_fields.py: 106: tmag, teff, depth, dec = map(num, (row.get("st_tmag"), row.get("st_teff"), row.get("pl_trandep"), row.get("dec")))
+tests\tic_stratified_pilot_before_stellar_fields.py: 107: if tic in unique or None in (tmag, teff, depth, dec):
+tests\tic_stratified_pilot_before_stellar_fields.py: 113: "stratum_depth": depth_bin(depth),
+tests\tic_stratified_pilot_before_stellar_fields.py: 115: "shared_tic": int(tic_counts[tic] > 1),
+tests\tic_stratified_pilot_before_stellar_fields.py: 116: "tic_multiplicity_records": tic_counts[tic],
+tests\tic_stratified_pilot_before_stellar_fields.py: 118: unique[tic] = candidate
+tests\tic_stratified_pilot_before_stellar_fields.py: 122: key = (row["stratum_tmag"], row["stratum_teff"], row["stratum_depth"])
+tests\tic_stratified_pilot_before_stellar_fields.py: 133: # Second pass: prioritize shared TICs not yet represented.
+tests\tic_stratified_pilot_before_stellar_fields.py: 134: shared = sorted((r for r in unique.values() if r["shared_tic"] and r["tid"] not in used),
+tests\tic_stratified_pilot_before_stellar_fields.py: 135: key=lambda r: (-r["tic_multiplicity_records"], int(float(r["tid"]))))
+tests\tic_stratified_pilot_before_stellar_fields.py: 139: # Fill remaining slots by round-robin through strata, deterministic by TIC ID.
+tests\tic_stratified_pilot_before_stellar_fields.py: 153: raise RuntimeError(f"Could select only {len(selected)} unique TICs")
+tests\tic_stratified_pilot_before_stellar_fields.py: 179: tic_id = int(float(row["tid"]))
+tests\tic_stratified_pilot_before_stellar_fields.py: 180: print(f"[{index:02d}/{len(selected)}] TIC {tic_id} (TOI {row['toi']})")
+tests\tic_stratified_pilot_before_stellar_fields.py: 182: tic = query_tic(session, tic_id)
+tests\tic_stratified_pilot_before_stellar_fields.py: 184: "selection_index": index, "toi": row["toi"], "tic_id": tic_id,
+tests\tic_stratified_pilot_before_stellar_fields.py: 186: "toi_depth_ppm": row.get("pl_trandep", ""), "toi_ra_deg": row.get("ra", ""),
+tests\tic_stratified_pilot_before_stellar_fields.py: 188: "stratum_teff": row["stratum_teff"], "stratum_depth": row["stratum_depth"],
+tests\tic_stratified_pilot_before_stellar_fields.py: 189: "hemisphere": row["hemisphere"], "shared_tic": row["shared_tic"],
+tests\tic_stratified_pilot_before_stellar_fields.py: 190: "tic_multiplicity_records": row["tic_multiplicity_records"],
+tests\tic_stratified_pilot_before_stellar_fields.py: 192: for field in ["ID", *BANDS]: result[f"tic_{field}"] = tic.get(field)
+tests\tic_stratified_pilot_before_stellar_fields.py: 195: failures.append({"selection_index": index, "toi": row["toi"], "tic_id": tic_id, "error": str(exc)})
+tests\tic_stratified_pilot_before_stellar_fields.py: 200: sample_path = metadata / f"tic_stratified_pilot_{stamp}.csv"
+tests\tic_stratified_pilot_before_stellar_fields.py: 201: fields = list(output[0]) if output else ["selection_index", "toi", "tic_id"]
+tests\tic_stratified_pilot_before_stellar_fields.py: 203: failure_path = metadata / f"tic_stratified_pilot_failures_{stamp}.csv"
+tests\tic_stratified_pilot_before_stellar_fields.py: 204: write_csv(failure_path, failures, ["selection_index", "toi", "tic_id", "error"])
+tests\tic_stratified_pilot_before_stellar_fields.py: 208: values = [r.get(f"tic_{field}") for r in output]
+tests\tic_stratified_pilot_before_stellar_fields.py: 212: coverage_path = tables / "tic_photometry_coverage.csv"
+tests\tic_stratified_pilot_before_stellar_fields.py: 215: stratum_counts = Counter((r["stratum_tmag"], r["stratum_teff"], r["stratum_depth"], r["hemisphere"]) for r in output)
+tests\tic_stratified_pilot_before_stellar_fields.py: 216: report_path = reports / "tic_stratified_pilot_report.md"
+tests\tic_stratified_pilot_before_stellar_fields.py: 217: report = ["# Stratified TIC pilot report", "", f"- Generated UTC: `{datetime.now(timezone.utc).isoformat()}`",
+tests\tic_stratified_pilot_before_stellar_fields.py: 218: f"- Requested TICs: **{len(selected)}**", f"- Successful TICs: **{len(output)}**",
+tests\tic_stratified_pilot_before_stellar_fields.py: 219: f"- Failed TICs: **{len(failures)}**", "", "## Photometric coverage", ""]
+tests\tic_stratified_pilot_before_stellar_fields.py: 224: "This pilot measures field availability in a deterministic stratified sample. It does not estimate full-catalog coverage and does not define detectability or priority."]
+tests\tic_stratified_pilot_before_stellar_fields.py: 229: "source_sha256": sha256(raw), "selection_method": "deterministic 3x3x3 strata plus shared-TIC priority and round-robin fill",
+tests\tic_stratified_pilot_before_stellar_fields.py: 231: "service": "Mast.Catalogs.Filtered.Tic.Rows", "sample_file": sample_path.relative_to(root).as_posix(),
+tests\tic_stratified_pilot_before_stellar_fields.py: 236: manifest_path = metadata / f"tic_stratified_pilot_manifest_{stamp}.json"
+tests\verify_detectability_inputs.py: 27: ("pl_trandeperr1", "pl_trandeperr2"),

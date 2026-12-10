@@ -1,0 +1,8 @@
+# Paquetes que el código importa realmente (Python 3.11)
+numpy>=2.4
+pandas>=2.2
+matplotlib>=3.8
+astropy>=8.0
+astroquery>=0.4.12
+requests>=2.34
+pytest>=9.2

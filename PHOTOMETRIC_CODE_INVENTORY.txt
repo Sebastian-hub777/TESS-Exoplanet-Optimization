@@ -1,0 +1,3 @@
+src\detectability.py
+tests\audit_photometric_transformation.py
+tests\verify_detectability_inputs.py
